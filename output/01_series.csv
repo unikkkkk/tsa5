@@ -1,0 +1,1822 @@
+series;x;y;ideal;observed
+synthetic;0.0;11.5236;10.0;True
+synthetic;1.0;4.8001;10.0;True
+synthetic;2.0;13.7523;10.0001;True
+synthetic;3.0;14.703;10.0002;True
+synthetic;4.0;0.2452;10.0004;True
+synthetic;5.0;3.4897;10.0006;True
+synthetic;6.0;10.64;10.0008;True
+synthetic;7.0;8.4199;10.0011;True
+synthetic;8.0;9.9174;10.0014;True
+synthetic;9.0;5.7366;10.0018;True
+synthetic;10.0;14.3992;10.0022;True
+synthetic;11.0;13.8916;10.0027;True
+synthetic;12.0;10.3334;10.0032;True
+synthetic;13.0;15.64;10.0038;True
+synthetic;14.0;12.3419;10.0044;True
+synthetic;15.0;5.7085;10.005;True
+synthetic;16.0;11.8494;10.0057;True
+synthetic;17.0;5.212;10.0064;True
+synthetic;18.0;14.3995;10.0072;True
+synthetic;19.0;9.7584;10.008;True
+synthetic;20.0;9.0846;10.0089;True
+synthetic;21.0;6.6052;10.0098;True
+synthetic;22.0;16.1235;10.0108;True
+synthetic;23.0;9.2391;10.0118;True
+synthetic;24.0;7.8712;10.0128;True
+synthetic;25.0;8.2532;10.0139;True
+synthetic;26.0;12.6766;10.015;True
+synthetic;27.0;11.8434;10.0162;True
+synthetic;28.0;12.0811;10.0174;True
+synthetic;29.0;12.1728;10.0187;True
+synthetic;30.0;20.7282;10.02;True
+synthetic;31.0;7.9893;10.0214;True
+synthetic;32.0;7.4615;10.0228;True
+synthetic;33.0;5.9553;10.0242;True
+synthetic;34.0;13.1056;10.0257;True
+synthetic;35.0;15.6721;10.0272;True
+synthetic;36.0;9.4591;10.0288;True
+synthetic;37.0;5.8296;10.0304;True
+synthetic;38.0;5.9097;10.0321;True
+synthetic;39.0;13.2868;10.0338;True
+synthetic;40.0;13.7518;10.0356;True
+synthetic;41.0;12.7531;10.0374;True
+synthetic;42.0;6.7117;10.0392;True
+synthetic;43.0;11.2019;10.0411;True
+synthetic;44.0;10.6265;10.043;True
+synthetic;45.0;11.1384;10.045;True
+synthetic;46.0;14.4042;10.047;True
+synthetic;47.0;11.1671;10.0491;True
+synthetic;48.0;13.4458;10.0512;True
+synthetic;49.0;10.3913;10.0534;True
+synthetic;50.0;11.5012;10.0556;True
+synthetic;51.0;13.2142;10.0578;True
+synthetic;52.0;2.7743;10.0601;True
+synthetic;53.0;8.4641;10.0624;True
+synthetic;54.0;7.7129;10.0648;True
+synthetic;55.0;6.8728;10.0672;True
+synthetic;56.0;8.694;10.0697;True
+synthetic;57.0;17.5469;10.0722;True
+synthetic;58.0;5.7456;10.0748;True
+synthetic;59.0;14.9187;10.0774;True
+synthetic;60.0;1.6657;10.08;True
+synthetic;61.0;8.4083;10.0827;True
+synthetic;62.0;10.8992;10.0854;True
+synthetic;63.0;13.0193;10.0882;True
+synthetic;64.0;13.6472;10.091;True
+synthetic;65.0;14.0606;10.0939;True
+synthetic;66.0;8.3532;10.0968;True
+synthetic;67.0;7.788;10.0998;True
+synthetic;68.0;14.3926;10.1028;True
+synthetic;69.0;9.1493;10.1058;True
+synthetic;70.0;3.7305;10.1089;True
+synthetic;71.0;4.4456;10.112;True
+synthetic;72.0;5.5179;10.1152;True
+synthetic;73.0;12.6042;10.1184;True
+synthetic;74.0;10.8338;10.1217;True
+synthetic;75.0;13.5774;10.125;True
+synthetic;76.0;7.9921;10.1284;True
+synthetic;77.0;10.9245;10.1318;True
+synthetic;78.0;13.2632;10.1352;True
+synthetic;79.0;8.592;10.1387;True
+synthetic;80.0;12.4261;10.1422;True
+synthetic;81.0;6.8362;10.1458;True
+synthetic;82.0;8.3342;10.1494;True
+synthetic;83.0;8.2444;10.1531;True
+synthetic;84.0;4.1776;10.1568;True
+synthetic;85.0;12.5954;10.1606;True
+synthetic;86.0;7.8173;10.1644;True
+synthetic;87.0;10.2307;10.1682;True
+synthetic;88.0;12.5758;10.1721;True
+synthetic;89.0;12.4087;10.176;True
+synthetic;90.0;13.5069;10.18;True
+synthetic;91.0;9.6916;10.184;True
+synthetic;92.0;8.0716;10.1881;True
+synthetic;93.0;9.7936;10.1922;True
+synthetic;94.0;1.7597;10.1964;True
+synthetic;95.0;2.965;10.2006;True
+synthetic;96.0;3.5913;10.2048;True
+synthetic;97.0;5.2229;10.2091;True
+synthetic;98.0;12.2123;10.2134;True
+synthetic;99.0;5.6904;10.2178;True
+synthetic;100.0;8.3314;10.2222;True
+synthetic;101.0;16.7228;10.2267;True
+synthetic;102.0;8.4499;10.2312;True
+synthetic;103.0;13.9233;10.2358;True
+synthetic;104.0;5.5723;10.2404;True
+synthetic;105.0;9.2178;10.245;True
+synthetic;106.0;5.4996;10.2497;True
+synthetic;107.0;8.5593;10.2544;True
+synthetic;108.0;14.4607;10.2592;True
+synthetic;109.0;1.6274;10.264;True
+synthetic;110.0;12.441;10.2689;True
+synthetic;111.0;11.4625;10.2738;True
+synthetic;112.0;7.308;10.2788;True
+synthetic;113.0;3.0535;10.2838;True
+synthetic;114.0;10.6494;10.2888;True
+synthetic;115.0;7.6464;10.2939;True
+synthetic;116.0;11.4624;10.299;True
+synthetic;117.0;10.4135;10.3042;True
+synthetic;118.0;18.3183;10.3094;True
+synthetic;119.0;9.1179;10.3147;True
+synthetic;120.0;5.2025;10.32;True
+synthetic;121.0;11.2217;10.3254;True
+synthetic;122.0;11.4307;10.3308;True
+synthetic;123.0;17.1321;10.3362;True
+synthetic;124.0;14.5172;10.3417;True
+synthetic;125.0;12.1316;10.3472;True
+synthetic;126.0;17.6693;10.3528;True
+synthetic;127.0;4.4146;10.3584;True
+synthetic;128.0;7.1653;10.3641;True
+synthetic;129.0;5.7369;10.3698;True
+synthetic;130.0;8.4265;10.3756;True
+synthetic;131.0;3.4979;10.3814;True
+synthetic;132.0;13.563;10.3872;True
+synthetic;133.0;9.282;10.3931;True
+synthetic;134.0;3.045;10.399;True
+synthetic;135.0;5.3271;10.405;True
+synthetic;136.0;11.9786;10.411;True
+synthetic;137.0;14.6077;10.4171;True
+synthetic;138.0;20.4069;10.4232;True
+synthetic;139.0;24.9987;10.4294;True
+synthetic;140.0;12.5076;10.4356;True
+synthetic;141.0;5.4941;10.4418;True
+synthetic;142.0;-0.2121;10.4481;True
+synthetic;143.0;11.793;10.4544;True
+synthetic;144.0;6.3961;10.4608;True
+synthetic;145.0;8.3904;10.4672;True
+synthetic;146.0;7.4132;10.4737;True
+synthetic;147.0;9.7762;10.4802;True
+synthetic;148.0;15.8167;10.4868;True
+synthetic;149.0;11.2786;10.4934;True
+synthetic;150.0;9.7068;10.5;True
+synthetic;151.0;5.3284;10.5067;True
+synthetic;152.0;2.14;10.5134;True
+synthetic;153.0;8.0887;10.5202;True
+synthetic;154.0;10.2581;10.527;True
+synthetic;155.0;19.3735;10.5339;True
+synthetic;156.0;11.1922;10.5408;True
+synthetic;157.0;15.4615;10.5478;True
+synthetic;158.0;8.0583;10.5548;True
+synthetic;159.0;4.6371;10.5618;True
+synthetic;160.0;5.7433;10.5689;True
+synthetic;161.0;6.9499;10.576;True
+synthetic;162.0;21.2255;10.5832;True
+synthetic;163.0;6.4835;10.5904;True
+synthetic;164.0;14.7901;10.5977;True
+synthetic;165.0;6.0904;10.605;True
+synthetic;166.0;15.2702;10.6124;True
+synthetic;167.0;12.5445;10.6198;True
+synthetic;168.0;9.844;10.6272;True
+synthetic;169.0;10.4309;10.6347;True
+synthetic;170.0;7.3683;10.6422;True
+synthetic;171.0;12.8802;10.6498;True
+synthetic;172.0;8.3825;10.6574;True
+synthetic;173.0;4.5371;10.6651;True
+synthetic;174.0;4.2831;10.6728;True
+synthetic;175.0;11.5435;10.6806;True
+synthetic;176.0;18.5838;10.6884;True
+synthetic;177.0;11.4962;10.6962;True
+synthetic;178.0;10.1109;10.7041;True
+synthetic;179.0;12.1412;10.712;True
+synthetic;180.0;17.25;10.72;True
+synthetic;181.0;11.8249;10.728;True
+synthetic;182.0;8.6815;10.7361;True
+synthetic;183.0;16.2756;10.7442;True
+synthetic;184.0;12.8961;10.7524;True
+synthetic;185.0;18.4393;10.7606;True
+synthetic;186.0;11.685;10.7688;True
+synthetic;187.0;4.6547;10.7771;True
+synthetic;188.0;3.9446;10.7854;True
+synthetic;189.0;19.0484;10.7938;True
+synthetic;190.0;19.4206;10.8022;True
+synthetic;191.0;9.9131;10.8107;True
+synthetic;192.0;8.9033;10.8192;True
+synthetic;193.0;18.135;10.8278;True
+synthetic;194.0;5.3011;10.8364;True
+synthetic;195.0;6.3714;10.845;True
+synthetic;196.0;14.0703;10.8537;True
+synthetic;197.0;8.8894;10.8624;True
+synthetic;198.0;10.8456;10.8712;True
+synthetic;199.0;10.0628;10.88;True
+synthetic;200.0;12.5768;10.8889;True
+synthetic;201.0;17.9352;10.8978;True
+synthetic;202.0;11.3597;10.9068;True
+synthetic;203.0;14.1354;10.9158;True
+synthetic;204.0;0.6739;10.9248;True
+synthetic;205.0;10.6903;10.9339;True
+synthetic;206.0;6.7269;10.943;True
+synthetic;207.0;4.8581;10.9522;True
+synthetic;208.0;6.5707;10.9614;True
+synthetic;209.0;9.3001;10.9707;True
+synthetic;210.0;15.5595;10.98;True
+synthetic;211.0;4.3574;10.9894;True
+synthetic;212.0;11.1519;10.9988;True
+synthetic;213.0;8.5874;11.0082;True
+synthetic;214.0;9.3793;11.0177;True
+synthetic;215.0;16.041;11.0272;True
+synthetic;216.0;13.7274;11.0368;True
+synthetic;217.0;17.7334;11.0464;True
+synthetic;218.0;10.2836;11.0561;True
+synthetic;219.0;7.5861;11.0658;True
+synthetic;220.0;9.9563;11.0756;True
+synthetic;221.0;12.2978;11.0854;True
+synthetic;222.0;11.9781;11.0952;True
+synthetic;223.0;5.6831;11.1051;True
+synthetic;224.0;11.5675;11.115;True
+synthetic;225.0;12.2661;11.125;True
+synthetic;226.0;23.7224;11.135;True
+synthetic;227.0;20.5293;11.1451;True
+synthetic;228.0;6.889;11.1552;True
+synthetic;229.0;9.7284;11.1654;True
+synthetic;230.0;3.8583;11.1756;True
+synthetic;231.0;8.2323;11.1858;True
+synthetic;232.0;12.7741;11.1961;True
+synthetic;233.0;17.2357;11.2064;True
+synthetic;234.0;7.5714;11.2168;True
+synthetic;235.0;7.9565;11.2272;True
+synthetic;236.0;0.5012;11.2377;True
+synthetic;237.0;10.4349;11.2482;True
+synthetic;238.0;5.9467;11.2588;True
+synthetic;239.0;8.6222;11.2694;True
+synthetic;240.0;6.8957;11.28;True
+synthetic;241.0;10.8194;11.2907;True
+synthetic;242.0;2.5128;11.3014;True
+synthetic;243.0;3.977;11.3122;True
+synthetic;244.0;21.9693;11.323;True
+synthetic;245.0;4.8968;11.3339;True
+synthetic;246.0;5.8609;11.3448;True
+synthetic;247.0;20.5403;11.3558;True
+synthetic;248.0;25.8921;11.3668;True
+synthetic;249.0;5.52;11.3778;True
+synthetic;250.0;9.5476;11.3889;True
+synthetic;251.0;13.1078;11.4;True
+synthetic;252.0;20.0547;11.4112;True
+synthetic;253.0;6.4881;11.4224;True
+synthetic;254.0;10.2073;11.4337;True
+synthetic;255.0;15.3317;11.445;True
+synthetic;256.0;13.6302;11.4564;True
+synthetic;257.0;9.587;11.4678;True
+synthetic;258.0;10.8101;11.4792;True
+synthetic;259.0;4.6162;11.4907;True
+synthetic;260.0;10.3114;11.5022;True
+synthetic;261.0;10.1819;11.5138;True
+synthetic;262.0;12.6863;11.5254;True
+synthetic;263.0;8.7605;11.5371;True
+synthetic;264.0;13.9065;11.5488;True
+synthetic;265.0;16.6241;11.5606;True
+synthetic;266.0;12.3495;11.5724;True
+synthetic;267.0;13.343;11.5842;True
+synthetic;268.0;11.8619;11.5961;True
+synthetic;269.0;11.6084;11.608;True
+synthetic;270.0;8.0122;11.62;True
+synthetic;271.0;13.2145;11.632;True
+synthetic;272.0;11.1577;11.6441;True
+synthetic;273.0;22.122;11.6562;True
+synthetic;274.0;19.5351;11.6684;True
+synthetic;275.0;13.6098;11.6806;True
+synthetic;276.0;7.8775;11.6928;True
+synthetic;277.0;6.143;11.7051;True
+synthetic;278.0;17.6731;11.7174;True
+synthetic;279.0;13.0435;11.7298;True
+synthetic;280.0;14.1429;11.7422;True
+synthetic;281.0;3.0318;11.7547;True
+synthetic;282.0;16.4044;11.7672;True
+synthetic;283.0;14.0519;11.7798;True
+synthetic;284.0;6.2402;11.7924;True
+synthetic;285.0;9.4474;11.805;True
+synthetic;286.0;13.1363;11.8177;True
+synthetic;287.0;12.0928;11.8304;True
+synthetic;288.0;10.3823;11.8432;True
+synthetic;289.0;11.3386;11.856;True
+synthetic;290.0;10.609;11.8689;True
+synthetic;291.0;12.6446;11.8818;True
+synthetic;292.0;19.2522;11.8948;True
+synthetic;293.0;-0.9255;11.9078;True
+synthetic;294.0;10.7365;11.9208;True
+synthetic;295.0;12.8165;11.9339;True
+synthetic;296.0;13.427;11.947;True
+synthetic;297.0;10.1006;11.9602;True
+synthetic;298.0;3.1898;11.9734;True
+synthetic;299.0;13.6267;11.9867;True
+synthetic;300.0;20.6368;12.0;True
+synthetic;301.0;4.344;12.0134;True
+synthetic;302.0;16.3459;12.0268;True
+synthetic;303.0;10.3976;12.0402;True
+synthetic;304.0;11.7471;12.0537;True
+synthetic;305.0;6.8027;12.0672;True
+synthetic;306.0;10.4085;12.0808;True
+synthetic;307.0;18.5946;12.0944;True
+synthetic;308.0;15.0214;12.1081;True
+synthetic;309.0;20.7834;12.1218;True
+synthetic;310.0;18.0226;12.1356;True
+synthetic;311.0;14.3448;12.1494;True
+synthetic;312.0;20.8829;12.1632;True
+synthetic;313.0;14.3721;12.1771;True
+synthetic;314.0;16.331;12.191;True
+synthetic;315.0;10.7221;12.205;True
+synthetic;316.0;12.5518;12.219;True
+synthetic;317.0;8.746;12.2331;True
+synthetic;318.0;17.1951;12.2472;True
+synthetic;319.0;6.3698;12.2614;True
+synthetic;320.0;16.1873;12.2756;True
+synthetic;321.0;11.3365;12.2898;True
+synthetic;322.0;18.1603;12.3041;True
+synthetic;323.0;16.0728;12.3184;True
+synthetic;324.0;21.436;12.3328;True
+synthetic;325.0;16.0011;12.3472;True
+synthetic;326.0;4.5015;12.3617;True
+synthetic;327.0;12.0414;12.3762;True
+synthetic;328.0;6.5307;12.3908;True
+synthetic;329.0;9.814;12.4054;True
+synthetic;330.0;19.9761;12.42;True
+synthetic;331.0;15.6224;12.4347;True
+synthetic;332.0;8.9548;12.4494;True
+synthetic;333.0;7.3956;12.4642;True
+synthetic;334.0;12.6429;12.479;True
+synthetic;335.0;6.4111;12.4939;True
+synthetic;336.0;9.1531;12.5088;True
+synthetic;337.0;14.0838;12.5238;True
+synthetic;338.0;18.3153;12.5388;True
+synthetic;339.0;15.5976;12.5538;True
+synthetic;340.0;1.1124;12.5689;True
+synthetic;341.0;14.1059;12.584;True
+synthetic;342.0;12.9594;12.5992;True
+synthetic;343.0;14.6839;12.6144;True
+synthetic;344.0;20.7107;12.6297;True
+synthetic;345.0;2.3288;12.645;True
+synthetic;346.0;9.7048;12.6604;True
+synthetic;347.0;15.6303;12.6758;True
+synthetic;348.0;4.7832;12.6912;True
+synthetic;349.0;20.0864;12.7067;True
+synthetic;350.0;14.564;12.7222;True
+synthetic;351.0;16.9707;12.7378;True
+synthetic;352.0;9.8987;12.7534;True
+synthetic;353.0;16.8379;12.7691;True
+synthetic;354.0;18.1272;12.7848;True
+synthetic;355.0;13.9649;12.8006;True
+synthetic;356.0;13.9884;12.8164;True
+synthetic;357.0;14.1839;12.8322;True
+synthetic;358.0;8.5314;12.8481;True
+synthetic;359.0;12.1264;12.864;True
+synthetic;360.0;12.1174;12.88;True
+synthetic;361.0;14.813;12.896;True
+synthetic;362.0;17.9112;12.9121;True
+synthetic;363.0;7.6355;12.9282;True
+synthetic;364.0;12.3193;12.9444;True
+synthetic;365.0;20.3678;12.9606;True
+synthetic;366.0;9.2589;12.9768;True
+synthetic;367.0;8.8818;12.9931;True
+synthetic;368.0;14.021;13.0094;True
+synthetic;369.0;17.2477;13.0258;True
+synthetic;370.0;13.0994;13.0422;True
+synthetic;371.0;19.7035;13.0587;True
+synthetic;372.0;17.3592;13.0752;True
+synthetic;373.0;17.3009;13.0918;True
+synthetic;374.0;15.8789;13.1084;True
+synthetic;375.0;24.7633;13.125;True
+synthetic;376.0;12.1159;13.1417;True
+synthetic;377.0;3.1408;13.1584;True
+synthetic;378.0;21.1965;13.1752;True
+synthetic;379.0;10.9035;13.192;True
+synthetic;380.0;13.7483;13.2089;True
+synthetic;381.0;19.7736;13.2258;True
+synthetic;382.0;5.2315;13.2428;True
+synthetic;383.0;7.0015;13.2598;True
+synthetic;384.0;5.2704;13.2768;True
+synthetic;385.0;9.3232;13.2939;True
+synthetic;386.0;15.5092;13.311;True
+synthetic;387.0;15.9491;13.3282;True
+synthetic;388.0;14.7268;13.3454;True
+synthetic;389.0;6.2989;13.3627;True
+synthetic;390.0;1.8295;13.38;True
+synthetic;391.0;13.6691;13.3974;True
+synthetic;392.0;11.0559;13.4148;True
+synthetic;393.0;15.7291;13.4322;True
+synthetic;394.0;16.9595;13.4497;True
+synthetic;395.0;14.1584;13.4672;True
+synthetic;396.0;17.2855;13.4848;True
+synthetic;397.0;14.6485;13.5024;True
+synthetic;398.0;16.1704;13.5201;True
+synthetic;399.0;10.0144;13.5378;True
+synthetic;400.0;12.6575;13.5556;True
+synthetic;401.0;14.5572;13.5734;True
+synthetic;402.0;17.6938;13.5912;True
+synthetic;403.0;11.6404;13.6091;True
+synthetic;404.0;16.2329;13.627;True
+synthetic;405.0;12.3158;13.645;True
+synthetic;406.0;13.0753;13.663;True
+synthetic;407.0;17.8287;13.6811;True
+synthetic;408.0;3.7339;13.6992;True
+synthetic;409.0;7.235;13.7174;True
+synthetic;410.0;6.3246;13.7356;True
+synthetic;411.0;2.0857;13.7538;True
+synthetic;412.0;10.3808;13.7721;True
+synthetic;413.0;17.5376;13.7904;True
+synthetic;414.0;12.3844;13.8088;True
+synthetic;415.0;14.8162;13.8272;True
+synthetic;416.0;19.2918;13.8457;True
+synthetic;417.0;20.5026;13.8642;True
+synthetic;418.0;13.5371;13.8828;True
+synthetic;419.0;20.6693;13.9014;True
+synthetic;420.0;14.3806;13.92;True
+synthetic;421.0;9.7517;13.9387;True
+synthetic;422.0;10.9854;13.9574;True
+synthetic;423.0;6.5735;13.9762;True
+synthetic;424.0;9.5544;13.995;True
+synthetic;425.0;12.2238;14.0139;True
+synthetic;426.0;18.0507;14.0328;True
+synthetic;427.0;22.6556;14.0518;True
+synthetic;428.0;7.1598;14.0708;True
+synthetic;429.0;16.0539;14.0898;True
+synthetic;430.0;8.9062;14.1089;True
+synthetic;431.0;16.5015;14.128;True
+synthetic;432.0;13.4918;14.1472;True
+synthetic;433.0;5.0119;14.1664;True
+synthetic;434.0;18.8272;14.1857;True
+synthetic;435.0;11.18;14.205;True
+synthetic;436.0;11.5549;14.2244;True
+synthetic;437.0;8.895;14.2438;True
+synthetic;438.0;10.9918;14.2632;True
+synthetic;439.0;16.4221;14.2827;True
+synthetic;440.0;13.356;14.3022;True
+synthetic;441.0;15.9651;14.3218;True
+synthetic;442.0;16.151;14.3414;True
+synthetic;443.0;20.9644;14.3611;True
+synthetic;444.0;12.6669;14.3808;True
+synthetic;445.0;7.0163;14.4006;True
+synthetic;446.0;19.7565;14.4204;True
+synthetic;447.0;12.7828;14.4402;True
+synthetic;448.0;20.0331;14.4601;True
+synthetic;449.0;16.3969;14.48;True
+synthetic;450.0;13.8443;14.5;True
+synthetic;451.0;16.2639;14.52;True
+synthetic;452.0;24.2952;14.5401;True
+synthetic;453.0;24.9451;14.5602;True
+synthetic;454.0;14.9273;14.5804;True
+synthetic;455.0;15.4015;14.6006;True
+synthetic;456.0;20.002;14.6208;True
+synthetic;457.0;10.4128;14.6411;True
+synthetic;458.0;16.3268;14.6614;True
+synthetic;459.0;14.5525;14.6818;True
+synthetic;460.0;16.2718;14.7022;True
+synthetic;461.0;10.5558;14.7227;True
+synthetic;462.0;6.7954;14.7432;True
+synthetic;463.0;4.3988;14.7638;True
+synthetic;464.0;9.1974;14.7844;True
+synthetic;465.0;12.5116;14.805;True
+synthetic;466.0;13.3597;14.8257;True
+synthetic;467.0;24.5326;14.8464;True
+synthetic;468.0;20.3972;14.8672;True
+synthetic;469.0;10.0776;14.888;True
+synthetic;470.0;16.6474;14.9089;True
+synthetic;471.0;12.8944;14.9298;True
+synthetic;472.0;13.5289;14.9508;True
+synthetic;473.0;15.8984;14.9718;True
+synthetic;474.0;18.0887;14.9928;True
+synthetic;475.0;13.3176;15.0139;True
+synthetic;476.0;20.3543;15.035;True
+synthetic;477.0;9.3465;15.0562;True
+synthetic;478.0;15.1091;15.0774;True
+synthetic;479.0;28.0871;15.0987;True
+synthetic;480.0;16.2354;15.12;True
+synthetic;481.0;22.3074;15.1414;True
+synthetic;482.0;15.6204;15.1628;True
+synthetic;483.0;18.0881;15.1842;True
+synthetic;484.0;14.9218;15.2057;True
+synthetic;485.0;14.3752;15.2272;True
+synthetic;486.0;11.3514;15.2488;True
+synthetic;487.0;17.4219;15.2704;True
+synthetic;488.0;11.0344;15.2921;True
+synthetic;489.0;18.6417;15.3138;True
+synthetic;490.0;20.762;15.3356;True
+synthetic;491.0;17.19;15.3574;True
+synthetic;492.0;13.948;15.3792;True
+synthetic;493.0;17.6709;15.4011;True
+synthetic;494.0;13.8797;15.423;True
+synthetic;495.0;20.1227;15.445;True
+synthetic;496.0;6.31;15.467;True
+synthetic;497.0;13.8111;15.4891;True
+synthetic;498.0;5.5571;15.5112;True
+synthetic;499.0;8.0581;15.5334;True
+synthetic;500.0;22.3749;15.5556;False
+synthetic;501.0;20.0537;15.5778;False
+synthetic;502.0;12.0027;15.6001;False
+synthetic;503.0;8.1099;15.6224;False
+synthetic;504.0;0.8222;15.6448;False
+synthetic;505.0;12.9497;15.6672;False
+synthetic;506.0;27.7918;15.6897;False
+synthetic;507.0;17.8866;15.7122;False
+synthetic;508.0;12.9369;15.7348;False
+synthetic;509.0;18.0828;15.7574;False
+synthetic;510.0;7.9752;15.78;False
+synthetic;511.0;14.3161;15.8027;False
+synthetic;512.0;16.3228;15.8254;False
+synthetic;513.0;15.4177;15.8482;False
+synthetic;514.0;19.8251;15.871;False
+synthetic;515.0;17.6171;15.8939;False
+synthetic;516.0;19.2584;15.9168;False
+synthetic;517.0;12.4979;15.9398;False
+synthetic;518.0;20.4518;15.9628;False
+synthetic;519.0;24.1305;15.9858;False
+synthetic;520.0;11.1581;16.0089;False
+synthetic;521.0;11.5935;16.032;False
+synthetic;522.0;22.7341;16.0552;False
+synthetic;523.0;15.1217;16.0784;False
+synthetic;524.0;23.1208;16.1017;False
+synthetic;525.0;13.9123;16.125;False
+synthetic;526.0;23.4236;16.1484;False
+synthetic;527.0;16.8292;16.1718;False
+synthetic;528.0;17.4863;16.1952;False
+synthetic;529.0;24.0423;16.2187;False
+synthetic;530.0;14.4334;16.2422;False
+synthetic;531.0;11.5602;16.2658;False
+synthetic;532.0;14.0466;16.2894;False
+synthetic;533.0;18.5748;16.3131;False
+synthetic;534.0;8.508;16.3368;False
+synthetic;535.0;19.5479;16.3606;False
+synthetic;536.0;13.6905;16.3844;False
+synthetic;537.0;22.1473;16.4082;False
+synthetic;538.0;4.4608;16.4321;False
+synthetic;539.0;12.5232;16.456;False
+synthetic;540.0;8.0477;16.48;False
+synthetic;541.0;12.3729;16.504;False
+synthetic;542.0;17.7664;16.5281;False
+synthetic;543.0;15.6561;16.5522;False
+synthetic;544.0;15.3095;16.5764;False
+synthetic;545.0;15.8046;16.6006;False
+synthetic;546.0;17.6417;16.6248;False
+synthetic;547.0;11.6064;16.6491;False
+synthetic;548.0;20.2077;16.6734;False
+synthetic;549.0;20.0111;16.6978;False
+synthetic;550.0;18.6474;16.7222;False
+synthetic;551.0;19.5294;16.7467;False
+synthetic;552.0;18.2533;16.7712;False
+synthetic;553.0;26.9711;16.7958;False
+synthetic;554.0;16.3849;16.8204;False
+synthetic;555.0;15.3096;16.845;False
+synthetic;556.0;13.1021;16.8697;False
+synthetic;557.0;11.7331;16.8944;False
+synthetic;558.0;10.6968;16.9192;False
+synthetic;559.0;12.5;16.944;False
+synthetic;560.0;16.6155;16.9689;False
+synthetic;561.0;18.6653;16.9938;False
+synthetic;562.0;17.2745;17.0188;False
+synthetic;563.0;13.2161;17.0438;False
+synthetic;564.0;21.5697;17.0688;False
+synthetic;565.0;20.791;17.0939;False
+synthetic;566.0;16.3208;17.119;False
+synthetic;567.0;13.8796;17.1442;False
+synthetic;568.0;19.9116;17.1694;False
+synthetic;569.0;18.1346;17.1947;False
+synthetic;570.0;9.9794;17.22;False
+synthetic;571.0;16.9055;17.2454;False
+synthetic;572.0;18.5809;17.2708;False
+synthetic;573.0;12.7977;17.2962;False
+synthetic;574.0;18.2709;17.3217;False
+synthetic;575.0;10.0731;17.3472;False
+synthetic;576.0;24.0537;17.3728;False
+synthetic;577.0;23.6382;17.3984;False
+synthetic;578.0;16.1615;17.4241;False
+synthetic;579.0;19.2671;17.4498;False
+synthetic;580.0;5.4259;17.4756;False
+synthetic;581.0;11.7196;17.5014;False
+synthetic;582.0;16.0583;17.5272;False
+synthetic;583.0;12.1924;17.5531;False
+synthetic;584.0;21.151;17.579;False
+synthetic;585.0;27.5915;17.605;False
+synthetic;586.0;11.7479;17.631;False
+synthetic;587.0;13.4698;17.6571;False
+synthetic;588.0;18.8604;17.6832;False
+synthetic;589.0;25.7649;17.7094;False
+synthetic;590.0;11.6237;17.7356;False
+synthetic;591.0;19.007;17.7618;False
+synthetic;592.0;26.8946;17.7881;False
+synthetic;593.0;9.5556;17.8144;False
+synthetic;594.0;11.4355;17.8408;False
+synthetic;595.0;15.7492;17.8672;False
+synthetic;596.0;15.2907;17.8937;False
+synthetic;597.0;21.9832;17.9202;False
+synthetic;598.0;19.1551;17.9468;False
+synthetic;599.0;9.0985;17.9734;False
+synthetic;600.0;20.5771;18.0;False
+synthetic;601.0;15.139;18.0267;False
+synthetic;602.0;24.4257;18.0534;False
+synthetic;603.0;14.9423;18.0802;False
+synthetic;604.0;14.9239;18.107;False
+synthetic;605.0;20.8395;18.1339;False
+synthetic;606.0;21.9754;18.1608;False
+synthetic;607.0;20.4283;18.1878;False
+synthetic;608.0;9.7868;18.2148;False
+synthetic;609.0;20.932;18.2418;False
+synthetic;610.0;13.0973;18.2689;False
+synthetic;611.0;19.4724;18.296;False
+synthetic;612.0;11.2045;18.3232;False
+synthetic;613.0;20.582;18.3504;False
+synthetic;614.0;14.3447;18.3777;False
+synthetic;615.0;11.9918;18.405;False
+synthetic;616.0;22.0015;18.4324;False
+synthetic;617.0;19.668;18.4598;False
+synthetic;618.0;15.4173;18.4872;False
+synthetic;619.0;25.7706;18.5147;False
+synthetic;620.0;16.339;18.5422;False
+synthetic;621.0;18.7303;18.5698;False
+synthetic;622.0;19.942;18.5974;False
+synthetic;623.0;15.5268;18.6251;False
+synthetic;624.0;21.0085;18.6528;False
+synthetic;625.0;16.0133;18.6806;False
+synthetic;626.0;16.6502;18.7084;False
+synthetic;627.0;25.5494;18.7362;False
+synthetic;628.0;13.5612;18.7641;False
+synthetic;629.0;6.7281;18.792;False
+synthetic;630.0;26.8747;18.82;False
+synthetic;631.0;31.5947;18.848;False
+synthetic;632.0;16.8497;18.8761;False
+synthetic;633.0;9.22;18.9042;False
+synthetic;634.0;17.3799;18.9324;False
+synthetic;635.0;17.5294;18.9606;False
+synthetic;636.0;18.0392;18.9888;False
+synthetic;637.0;13.4501;19.0171;False
+synthetic;638.0;21.9432;19.0454;False
+synthetic;639.0;21.6963;19.0738;False
+synthetic;640.0;11.6302;19.1022;False
+synthetic;641.0;22.6267;19.1307;False
+synthetic;642.0;29.4226;19.1592;False
+synthetic;643.0;20.0476;19.1878;False
+synthetic;644.0;17.5297;19.2164;False
+synthetic;645.0;18.535;19.245;False
+synthetic;646.0;22.35;19.2737;False
+synthetic;647.0;10.6491;19.3024;False
+synthetic;648.0;20.1532;19.3312;False
+synthetic;649.0;17.4077;19.36;False
+synthetic;650.0;28.628;19.3889;False
+synthetic;651.0;18.5469;19.4178;False
+synthetic;652.0;27.7862;19.4468;False
+synthetic;653.0;13.9571;19.4758;False
+synthetic;654.0;22.4411;19.5048;False
+synthetic;655.0;21.1309;19.5339;False
+synthetic;656.0;15.2178;19.563;False
+synthetic;657.0;20.4792;19.5922;False
+synthetic;658.0;25.684;19.6214;False
+synthetic;659.0;18.0317;19.6507;False
+synthetic;660.0;11.2202;19.68;False
+synthetic;661.0;19.6215;19.7094;False
+synthetic;662.0;15.2266;19.7388;False
+synthetic;663.0;18.0565;19.7682;False
+synthetic;664.0;19.3898;19.7977;False
+synthetic;665.0;11.299;19.8272;False
+synthetic;666.0;11.7785;19.8568;False
+synthetic;667.0;22.2968;19.8864;False
+synthetic;668.0;17.3025;19.9161;False
+synthetic;669.0;7.1221;19.9458;False
+synthetic;670.0;23.8998;19.9756;False
+synthetic;671.0;21.3672;20.0054;False
+synthetic;672.0;16.4658;20.0352;False
+synthetic;673.0;13.4809;20.0651;False
+synthetic;674.0;24.2741;20.095;False
+synthetic;675.0;21.8718;20.125;False
+synthetic;676.0;32.068;20.155;False
+synthetic;677.0;22.286;20.1851;False
+synthetic;678.0;22.1537;20.2152;False
+synthetic;679.0;19.4107;20.2454;False
+synthetic;680.0;24.3594;20.2756;False
+synthetic;681.0;23.4312;20.3058;False
+synthetic;682.0;26.5947;20.3361;False
+synthetic;683.0;17.7598;20.3664;False
+synthetic;684.0;18.2198;20.3968;False
+synthetic;685.0;18.0317;20.4272;False
+synthetic;686.0;24.4117;20.4577;False
+synthetic;687.0;27.9801;20.4882;False
+synthetic;688.0;18.2246;20.5188;False
+synthetic;689.0;18.4255;20.5494;False
+synthetic;690.0;22.1504;20.58;False
+synthetic;691.0;19.3819;20.6107;False
+synthetic;692.0;25.4017;20.6414;False
+synthetic;693.0;9.4133;20.6722;False
+synthetic;694.0;16.5695;20.703;False
+synthetic;695.0;16.8218;20.7339;False
+synthetic;696.0;9.163;20.7648;False
+synthetic;697.0;15.9776;20.7958;False
+synthetic;698.0;16.251;20.8268;False
+synthetic;699.0;19.8523;20.8578;False
+synthetic;700.0;26.4537;20.8889;False
+synthetic;701.0;19.6947;20.92;False
+synthetic;702.0;15.7971;20.9512;False
+synthetic;703.0;20.6976;20.9824;False
+synthetic;704.0;26.2596;21.0137;False
+synthetic;705.0;16.1652;21.045;False
+synthetic;706.0;16.5235;21.0764;False
+synthetic;707.0;23.9005;21.1078;False
+synthetic;708.0;20.0315;21.1392;False
+synthetic;709.0;24.4081;21.1707;False
+synthetic;710.0;21.134;21.2022;False
+synthetic;711.0;24.7421;21.2338;False
+synthetic;712.0;16.09;21.2654;False
+synthetic;713.0;21.2367;21.2971;False
+synthetic;714.0;20.2753;21.3288;False
+synthetic;715.0;15.2811;21.3606;False
+synthetic;716.0;13.575;21.3924;False
+synthetic;717.0;24.8529;21.4242;False
+synthetic;718.0;19.7013;21.4561;False
+synthetic;719.0;16.3766;21.488;False
+synthetic;720.0;21.0391;21.52;False
+synthetic;721.0;27.1921;21.552;False
+synthetic;722.0;10.1804;21.5841;False
+synthetic;723.0;14.133;21.6162;False
+synthetic;724.0;17.0339;21.6484;False
+synthetic;725.0;28.9864;21.6806;False
+synthetic;726.0;23.1257;21.7128;False
+synthetic;727.0;25.5817;21.7451;False
+synthetic;728.0;16.0766;21.7774;False
+synthetic;729.0;16.2121;21.8098;False
+synthetic;730.0;24.0813;21.8422;False
+synthetic;731.0;22.1661;21.8747;False
+synthetic;732.0;24.6509;21.9072;False
+synthetic;733.0;21.0014;21.9398;False
+synthetic;734.0;23.3631;21.9724;False
+synthetic;735.0;22.7956;22.005;False
+synthetic;736.0;25.9265;22.0377;False
+synthetic;737.0;26.1055;22.0704;False
+synthetic;738.0;14.0038;22.1032;False
+synthetic;739.0;10.8997;22.136;False
+synthetic;740.0;27.1776;22.1689;False
+synthetic;741.0;28.1404;22.2018;False
+synthetic;742.0;17.1316;22.2348;False
+synthetic;743.0;12.9686;22.2678;False
+synthetic;744.0;22.796;22.3008;False
+synthetic;745.0;26.9881;22.3339;False
+synthetic;746.0;31.355;22.367;False
+synthetic;747.0;24.9817;22.4002;False
+synthetic;748.0;20.5748;22.4334;False
+synthetic;749.0;18.001;22.4667;False
+synthetic;750.0;22.5573;22.5;False
+synthetic;751.0;21.037;22.5334;False
+synthetic;752.0;17.4914;22.5668;False
+synthetic;753.0;32.844;22.6002;False
+synthetic;754.0;31.5595;22.6337;False
+synthetic;755.0;28.3475;22.6672;False
+synthetic;756.0;18.0965;22.7008;False
+synthetic;757.0;27.0095;22.7344;False
+synthetic;758.0;25.9662;22.7681;False
+synthetic;759.0;25.0145;22.8018;False
+synthetic;760.0;29.0839;22.8356;False
+synthetic;761.0;26.0462;22.8694;False
+synthetic;762.0;26.6033;22.9032;False
+synthetic;763.0;26.1216;22.9371;False
+synthetic;764.0;24.675;22.971;False
+synthetic;765.0;14.0869;23.005;False
+synthetic;766.0;23.4571;23.039;False
+synthetic;767.0;20.2921;23.0731;False
+synthetic;768.0;16.708;23.1072;False
+synthetic;769.0;31.5504;23.1414;False
+synthetic;770.0;31.8205;23.1756;False
+synthetic;771.0;30.0059;23.2098;False
+synthetic;772.0;24.5202;23.2441;False
+synthetic;773.0;30.0315;23.2784;False
+synthetic;774.0;23.3731;23.3128;False
+synthetic;775.0;24.3612;23.3472;False
+synthetic;776.0;17.9143;23.3817;False
+synthetic;777.0;25.4012;23.4162;False
+synthetic;778.0;23.7527;23.4508;False
+synthetic;779.0;16.9721;23.4854;False
+synthetic;780.0;23.264;23.52;False
+synthetic;781.0;23.156;23.5547;False
+synthetic;782.0;32.5772;23.5894;False
+synthetic;783.0;28.0953;23.6242;False
+synthetic;784.0;23.7162;23.659;False
+synthetic;785.0;24.9378;23.6939;False
+synthetic;786.0;23.9499;23.7288;False
+synthetic;787.0;22.7492;23.7638;False
+synthetic;788.0;18.3866;23.7988;False
+synthetic;789.0;23.0785;23.8338;False
+synthetic;790.0;20.1384;23.8689;False
+synthetic;791.0;17.6524;23.904;False
+synthetic;792.0;26.4953;23.9392;False
+synthetic;793.0;25.9307;23.9744;False
+synthetic;794.0;15.0762;24.0097;False
+synthetic;795.0;23.4316;24.045;False
+synthetic;796.0;29.0589;24.0804;False
+synthetic;797.0;29.4119;24.1158;False
+synthetic;798.0;29.2804;24.1512;False
+synthetic;799.0;24.3813;24.1867;False
+synthetic;800.0;19.997;24.2222;False
+synthetic;801.0;18.8393;24.2578;False
+synthetic;802.0;26.0164;24.2934;False
+synthetic;803.0;26.2255;24.3291;False
+synthetic;804.0;30.8015;24.3648;False
+synthetic;805.0;29.9005;24.4006;False
+synthetic;806.0;23.7752;24.4364;False
+synthetic;807.0;18.2512;24.4722;False
+synthetic;808.0;22.9126;24.5081;False
+synthetic;809.0;25.6302;24.544;False
+synthetic;810.0;23.5696;24.58;False
+synthetic;811.0;21.7266;24.616;False
+synthetic;812.0;25.9165;24.6521;False
+synthetic;813.0;22.1684;24.6882;False
+synthetic;814.0;21.584;24.7244;False
+synthetic;815.0;26.3178;24.7606;False
+synthetic;816.0;22.7868;24.7968;False
+synthetic;817.0;26.0536;24.8331;False
+synthetic;818.0;26.2354;24.8694;False
+synthetic;819.0;19.2087;24.9058;False
+synthetic;820.0;22.536;24.9422;False
+synthetic;821.0;32.1676;24.9787;False
+synthetic;822.0;19.2048;25.0152;False
+synthetic;823.0;14.4685;25.0518;False
+synthetic;824.0;15.7791;25.0884;False
+synthetic;825.0;25.2705;25.125;False
+synthetic;826.0;25.3163;25.1617;False
+synthetic;827.0;24.6104;25.1984;False
+synthetic;828.0;31.3061;25.2352;False
+synthetic;829.0;11.9079;25.272;False
+synthetic;830.0;27.2886;25.3089;False
+synthetic;831.0;33.153;25.3458;False
+synthetic;832.0;19.7439;25.3828;False
+synthetic;833.0;23.5207;25.4198;False
+synthetic;834.0;21.6923;25.4568;False
+synthetic;835.0;21.0222;25.4939;False
+synthetic;836.0;23.8997;25.531;False
+synthetic;837.0;32.7056;25.5682;False
+synthetic;838.0;34.7924;25.6054;False
+synthetic;839.0;23.963;25.6427;False
+synthetic;840.0;35.2053;25.68;False
+synthetic;841.0;25.8952;25.7174;False
+synthetic;842.0;34.5232;25.7548;False
+synthetic;843.0;25.3257;25.7922;False
+synthetic;844.0;26.485;25.8297;False
+synthetic;845.0;27.6946;25.8672;False
+synthetic;846.0;41.7991;25.9048;False
+synthetic;847.0;30.1989;25.9424;False
+synthetic;848.0;22.4438;25.9801;False
+synthetic;849.0;30.8628;26.0178;False
+synthetic;850.0;24.2464;26.0556;False
+synthetic;851.0;23.6446;26.0934;False
+synthetic;852.0;30.6742;26.1312;False
+synthetic;853.0;26.3245;26.1691;False
+synthetic;854.0;27.5999;26.207;False
+synthetic;855.0;26.3149;26.245;False
+synthetic;856.0;27.9659;26.283;False
+synthetic;857.0;28.4459;26.3211;False
+synthetic;858.0;16.6744;26.3592;False
+synthetic;859.0;29.7302;26.3974;False
+synthetic;860.0;21.5255;26.4356;False
+synthetic;861.0;19.2623;26.4738;False
+synthetic;862.0;26.22;26.5121;False
+synthetic;863.0;26.9703;26.5504;False
+synthetic;864.0;23.1213;26.5888;False
+synthetic;865.0;30.7824;26.6272;False
+synthetic;866.0;19.9548;26.6657;False
+synthetic;867.0;24.6695;26.7042;False
+synthetic;868.0;23.8184;26.7428;False
+synthetic;869.0;26.5484;26.7814;False
+synthetic;870.0;28.2143;26.82;False
+synthetic;871.0;21.8192;26.8587;False
+synthetic;872.0;30.5188;26.8974;False
+synthetic;873.0;27.2512;26.9362;False
+synthetic;874.0;17.5153;26.975;False
+synthetic;875.0;17.2209;27.0139;False
+synthetic;876.0;26.9912;27.0528;False
+synthetic;877.0;25.9869;27.0918;False
+synthetic;878.0;26.6137;27.1308;False
+synthetic;879.0;27.0299;27.1698;False
+synthetic;880.0;28.3367;27.2089;False
+synthetic;881.0;31.9863;27.248;False
+synthetic;882.0;21.7317;27.2872;False
+synthetic;883.0;21.4666;27.3264;False
+synthetic;884.0;21.8991;27.3657;False
+synthetic;885.0;28.8496;27.405;False
+synthetic;886.0;33.6691;27.4444;False
+synthetic;887.0;25.3271;27.4838;False
+synthetic;888.0;15.0147;27.5232;False
+synthetic;889.0;19.0427;27.5627;False
+synthetic;890.0;23.437;27.6022;False
+synthetic;891.0;24.8532;27.6418;False
+synthetic;892.0;25.6395;27.6814;False
+synthetic;893.0;27.914;27.7211;False
+synthetic;894.0;26.2021;27.7608;False
+synthetic;895.0;33.0473;27.8006;False
+synthetic;896.0;24.4603;27.8404;False
+synthetic;897.0;23.5686;27.8802;False
+synthetic;898.0;30.3145;27.9201;False
+synthetic;899.0;20.2818;27.96;False
+synthetic;900.0;29.9485;28.0;False
+synthetic;901.0;28.5528;28.04;False
+synthetic;902.0;27.3429;28.0801;False
+synthetic;903.0;36.0616;28.1202;False
+synthetic;904.0;25.0493;28.1604;False
+synthetic;905.0;38.502;28.2006;False
+synthetic;906.0;27.1136;28.2408;False
+synthetic;907.0;21.896;28.2811;False
+synthetic;908.0;28.671;28.3214;False
+synthetic;909.0;22.9806;28.3618;False
+synthetic;910.0;24.6434;28.4022;False
+synthetic;911.0;30.4279;28.4427;False
+synthetic;912.0;31.2611;28.4832;False
+synthetic;913.0;25.4129;28.5238;False
+synthetic;914.0;33.5014;28.5644;False
+synthetic;915.0;34.3925;28.605;False
+synthetic;916.0;35.8272;28.6457;False
+synthetic;917.0;31.3335;28.6864;False
+synthetic;918.0;35.5443;28.7272;False
+synthetic;919.0;19.364;28.768;False
+synthetic;920.0;27.2194;28.8089;False
+synthetic;921.0;24.5148;28.8498;False
+synthetic;922.0;29.4869;28.8908;False
+synthetic;923.0;26.0745;28.9318;False
+synthetic;924.0;28.142;28.9728;False
+synthetic;925.0;38.4248;29.0139;False
+synthetic;926.0;28.2064;29.055;False
+synthetic;927.0;31.1652;29.0962;False
+synthetic;928.0;27.9761;29.1374;False
+synthetic;929.0;29.5573;29.1787;False
+synthetic;930.0;29.2501;29.22;False
+synthetic;931.0;31.503;29.2614;False
+synthetic;932.0;35.1293;29.3028;False
+synthetic;933.0;37.5812;29.3442;False
+synthetic;934.0;30.9338;29.3857;False
+synthetic;935.0;32.375;29.4272;False
+synthetic;936.0;23.7145;29.4688;False
+synthetic;937.0;29.071;29.5104;False
+synthetic;938.0;34.2535;29.5521;False
+synthetic;939.0;33.9236;29.5938;False
+synthetic;940.0;30.6936;29.6356;False
+synthetic;941.0;34.1093;29.6774;False
+synthetic;942.0;32.173;29.7192;False
+synthetic;943.0;35.7626;29.7611;False
+synthetic;944.0;31.2498;29.803;False
+synthetic;945.0;28.0665;29.845;False
+synthetic;946.0;31.5662;29.887;False
+synthetic;947.0;15.2761;29.9291;False
+synthetic;948.0;31.8856;29.9712;False
+synthetic;949.0;11.7713;30.0134;False
+synthetic;950.0;21.4382;30.0556;False
+synthetic;951.0;32.3566;30.0978;False
+synthetic;952.0;32.5277;30.1401;False
+synthetic;953.0;24.3703;30.1824;False
+synthetic;954.0;26.6643;30.2248;False
+synthetic;955.0;37.1199;30.2672;False
+synthetic;956.0;27.8895;30.3097;False
+synthetic;957.0;41.5668;30.3522;False
+synthetic;958.0;30.3852;30.3948;False
+synthetic;959.0;32.4775;30.4374;False
+synthetic;960.0;38.5644;30.48;False
+synthetic;961.0;31.1778;30.5227;False
+synthetic;962.0;25.5537;30.5654;False
+synthetic;963.0;30.0596;30.6082;False
+synthetic;964.0;30.473;30.651;False
+synthetic;965.0;23.8702;30.6939;False
+synthetic;966.0;29.4576;30.7368;False
+synthetic;967.0;27.0688;30.7798;False
+synthetic;968.0;35.4445;30.8228;False
+synthetic;969.0;31.0389;30.8658;False
+synthetic;970.0;29.4949;30.9089;False
+synthetic;971.0;30.4211;30.952;False
+synthetic;972.0;32.1108;30.9952;False
+synthetic;973.0;34.1225;31.0384;False
+synthetic;974.0;26.0831;31.0817;False
+synthetic;975.0;25.9171;31.125;False
+synthetic;976.0;36.6918;31.1684;False
+synthetic;977.0;29.1501;31.2118;False
+synthetic;978.0;24.171;31.2552;False
+synthetic;979.0;33.5178;31.2987;False
+synthetic;980.0;33.6591;31.3422;False
+synthetic;981.0;23.7322;31.3858;False
+synthetic;982.0;32.5768;31.4294;False
+synthetic;983.0;35.151;31.4731;False
+synthetic;984.0;33.3887;31.5168;False
+synthetic;985.0;34.7205;31.5606;False
+synthetic;986.0;24.583;31.6044;False
+synthetic;987.0;33.3034;31.6482;False
+synthetic;988.0;30.179;31.6921;False
+synthetic;989.0;29.3221;31.736;False
+synthetic;990.0;36.1328;31.78;False
+synthetic;991.0;39.2204;31.824;False
+synthetic;992.0;40.8399;31.8681;False
+synthetic;993.0;38.4862;31.9122;False
+synthetic;994.0;31.4077;31.9564;False
+synthetic;995.0;33.7642;32.0006;False
+synthetic;996.0;35.8789;32.0448;False
+synthetic;997.0;32.695;32.0891;False
+synthetic;998.0;32.7872;32.1334;False
+synthetic;999.0;36.2966;32.1778;False
+synthetic;1000.0;31.9258;32.2222;False
+synthetic;1001.0;28.6203;32.2667;False
+synthetic;1002.0;30.2388;32.3112;False
+synthetic;1003.0;35.5253;32.3558;False
+synthetic;1004.0;32.4153;32.4004;False
+synthetic;1005.0;34.146;32.445;False
+synthetic;1006.0;35.8401;32.4897;False
+synthetic;1007.0;30.6602;32.5344;False
+synthetic;1008.0;36.3604;32.5792;False
+synthetic;1009.0;34.5182;32.624;False
+synthetic;1010.0;26.4948;32.6689;False
+synthetic;1011.0;39.9253;32.7138;False
+synthetic;1012.0;30.255;32.7588;False
+synthetic;1013.0;24.5283;32.8038;False
+synthetic;1014.0;27.6236;32.8488;False
+synthetic;1015.0;27.7887;32.8939;False
+synthetic;1016.0;33.1999;32.939;False
+synthetic;1017.0;31.6149;32.9842;False
+synthetic;1018.0;31.3453;33.0294;False
+synthetic;1019.0;36.1732;33.0747;False
+synthetic;1020.0;34.8194;33.12;False
+synthetic;1021.0;34.7456;33.1654;False
+synthetic;1022.0;35.2599;33.2108;False
+synthetic;1023.0;36.3369;33.2562;False
+synthetic;1024.0;22.7619;33.3017;False
+synthetic;1025.0;31.525;33.3472;False
+synthetic;1026.0;22.4917;33.3928;False
+synthetic;1027.0;33.6187;33.4384;False
+synthetic;1028.0;33.4609;33.4841;False
+synthetic;1029.0;38.7575;33.5298;False
+synthetic;1030.0;39.5137;33.5756;False
+synthetic;1031.0;34.6352;33.6214;False
+synthetic;1032.0;31.1654;33.6672;False
+synthetic;1033.0;36.1389;33.7131;False
+synthetic;1034.0;31.1194;33.759;False
+synthetic;1035.0;33.798;33.805;False
+synthetic;1036.0;38.7817;33.851;False
+synthetic;1037.0;31.1082;33.8971;False
+synthetic;1038.0;37.9716;33.9432;False
+synthetic;1039.0;37.3764;33.9894;False
+synthetic;1040.0;29.2616;34.0356;False
+synthetic;1041.0;38.9513;34.0818;False
+synthetic;1042.0;37.6209;34.1281;False
+synthetic;1043.0;34.6841;34.1744;False
+synthetic;1044.0;30.4092;34.2208;False
+synthetic;1045.0;29.9712;34.2672;False
+synthetic;1046.0;31.6254;34.3137;False
+synthetic;1047.0;37.0732;34.3602;False
+synthetic;1048.0;29.6286;34.4068;False
+synthetic;1049.0;36.6409;34.4534;False
+synthetic;1050.0;28.2912;34.5;False
+synthetic;1051.0;33.5263;34.5467;False
+synthetic;1052.0;35.1417;34.5934;False
+synthetic;1053.0;46.8659;34.6402;False
+synthetic;1054.0;27.8004;34.687;False
+synthetic;1055.0;42.094;34.7339;False
+synthetic;1056.0;35.53;34.7808;False
+synthetic;1057.0;36.8836;34.8278;False
+synthetic;1058.0;35.4665;34.8748;False
+synthetic;1059.0;37.1454;34.9218;False
+synthetic;1060.0;34.2005;34.9689;False
+synthetic;1061.0;42.2863;35.016;False
+synthetic;1062.0;32.7808;35.0632;False
+synthetic;1063.0;40.7716;35.1104;False
+synthetic;1064.0;31.9359;35.1577;False
+synthetic;1065.0;34.9037;35.205;False
+synthetic;1066.0;29.8925;35.2524;False
+synthetic;1067.0;37.5749;35.2998;False
+synthetic;1068.0;42.5728;35.3472;False
+synthetic;1069.0;35.0079;35.3947;False
+synthetic;1070.0;34.4578;35.4422;False
+synthetic;1071.0;29.9167;35.4898;False
+synthetic;1072.0;34.391;35.5374;False
+synthetic;1073.0;27.6211;35.5851;False
+synthetic;1074.0;31.0684;35.6328;False
+synthetic;1075.0;36.8145;35.6806;False
+synthetic;1076.0;42.3234;35.7284;False
+synthetic;1077.0;49.8223;35.7762;False
+synthetic;1078.0;32.8912;35.8241;False
+synthetic;1079.0;43.0485;35.872;False
+synthetic;1080.0;37.1388;35.92;False
+synthetic;1081.0;35.2118;35.968;False
+synthetic;1082.0;38.1791;36.0161;False
+synthetic;1083.0;36.3738;36.0642;False
+synthetic;1084.0;36.6643;36.1124;False
+synthetic;1085.0;34.1189;36.1606;False
+synthetic;1086.0;29.2183;36.2088;False
+synthetic;1087.0;28.539;36.2571;False
+synthetic;1088.0;39.5716;36.3054;False
+synthetic;1089.0;34.9703;36.3538;False
+synthetic;1090.0;33.4218;36.4022;False
+synthetic;1091.0;36.4932;36.4507;False
+synthetic;1092.0;40.4739;36.4992;False
+synthetic;1093.0;37.4496;36.5478;False
+synthetic;1094.0;33.3161;36.5964;False
+synthetic;1095.0;42.7765;36.645;False
+synthetic;1096.0;44.5896;36.6937;False
+synthetic;1097.0;39.2152;36.7424;False
+synthetic;1098.0;41.6595;36.7912;False
+synthetic;1099.0;43.0498;36.84;False
+synthetic;1100.0;42.5394;36.8889;False
+synthetic;1101.0;40.0083;36.9378;False
+synthetic;1102.0;39.9785;36.9868;False
+synthetic;1103.0;39.6341;37.0358;False
+synthetic;1104.0;31.5981;37.0848;False
+synthetic;1105.0;40.6375;37.1339;False
+synthetic;1106.0;30.404;37.183;False
+synthetic;1107.0;33.2592;37.2322;False
+synthetic;1108.0;43.7992;37.2814;False
+synthetic;1109.0;41.5318;37.3307;False
+synthetic;1110.0;44.817;37.38;False
+synthetic;1111.0;36.071;37.4294;False
+synthetic;1112.0;31.7175;37.4788;False
+synthetic;1113.0;36.326;37.5282;False
+synthetic;1114.0;38.0878;37.5777;False
+synthetic;1115.0;38.0222;37.6272;False
+synthetic;1116.0;43.3452;37.6768;False
+synthetic;1117.0;35.9201;37.7264;False
+synthetic;1118.0;39.5363;37.7761;False
+synthetic;1119.0;32.8827;37.8258;False
+synthetic;1120.0;40.1271;37.8756;False
+synthetic;1121.0;37.9409;37.9254;False
+synthetic;1122.0;34.2261;37.9752;False
+synthetic;1123.0;36.8459;38.0251;False
+synthetic;1124.0;37.1541;38.075;False
+synthetic;1125.0;36.7742;38.125;False
+synthetic;1126.0;47.0317;38.175;False
+synthetic;1127.0;37.7329;38.2251;False
+synthetic;1128.0;37.0557;38.2752;False
+synthetic;1129.0;27.8381;38.3254;False
+synthetic;1130.0;33.9045;38.3756;False
+synthetic;1131.0;37.1104;38.4258;False
+synthetic;1132.0;35.0468;38.4761;False
+synthetic;1133.0;45.435;38.5264;False
+synthetic;1134.0;37.7521;38.5768;False
+synthetic;1135.0;45.0694;38.6272;False
+synthetic;1136.0;38.9862;38.6777;False
+synthetic;1137.0;38.9143;38.7282;False
+synthetic;1138.0;38.3348;38.7788;False
+synthetic;1139.0;38.8483;38.8294;False
+synthetic;1140.0;47.474;38.88;False
+synthetic;1141.0;27.3326;38.9307;False
+synthetic;1142.0;28.9737;38.9814;False
+synthetic;1143.0;36.3163;39.0322;False
+synthetic;1144.0;39.1557;39.083;False
+synthetic;1145.0;42.5844;39.1339;False
+synthetic;1146.0;41.5502;39.1848;False
+synthetic;1147.0;37.3145;39.2358;False
+synthetic;1148.0;44.382;39.2868;False
+synthetic;1149.0;44.4888;39.3378;False
+synthetic;1150.0;40.3092;39.3889;False
+synthetic;1151.0;44.2533;39.44;False
+synthetic;1152.0;40.8544;39.4912;False
+synthetic;1153.0;36.735;39.5424;False
+synthetic;1154.0;43.0828;39.5937;False
+synthetic;1155.0;40.1981;39.645;False
+synthetic;1156.0;39.7031;39.6964;False
+synthetic;1157.0;47.1125;39.7478;False
+synthetic;1158.0;27.5448;39.7992;False
+synthetic;1159.0;32.7623;39.8507;False
+synthetic;1160.0;33.9669;39.9022;False
+synthetic;1161.0;38.1375;39.9538;False
+synthetic;1162.0;38.7324;40.0054;False
+synthetic;1163.0;32.5205;40.0571;False
+synthetic;1164.0;35.183;40.1088;False
+synthetic;1165.0;35.8563;40.1606;False
+synthetic;1166.0;52.4995;40.2124;False
+synthetic;1167.0;49.2729;40.2642;False
+synthetic;1168.0;38.2573;40.3161;False
+synthetic;1169.0;38.5501;40.368;False
+synthetic;1170.0;34.674;40.42;False
+synthetic;1171.0;30.9314;40.472;False
+synthetic;1172.0;39.9397;40.5241;False
+synthetic;1173.0;35.5869;40.5762;False
+synthetic;1174.0;40.2041;40.6284;False
+synthetic;1175.0;32.6795;40.6806;False
+synthetic;1176.0;36.9229;40.7328;False
+synthetic;1177.0;41.5282;40.7851;False
+synthetic;1178.0;42.6685;40.8374;False
+synthetic;1179.0;42.9772;40.8898;False
+synthetic;1180.0;34.3398;40.9422;False
+synthetic;1181.0;45.2681;40.9947;False
+synthetic;1182.0;37.0461;41.0472;False
+synthetic;1183.0;44.264;41.0998;False
+synthetic;1184.0;41.0992;41.1524;False
+synthetic;1185.0;34.3231;41.205;False
+synthetic;1186.0;39.6767;41.2577;False
+synthetic;1187.0;43.1372;41.3104;False
+synthetic;1188.0;44.428;41.3632;False
+synthetic;1189.0;40.7111;41.416;False
+synthetic;1190.0;49.1278;41.4689;False
+synthetic;1191.0;46.5594;41.5218;False
+synthetic;1192.0;40.2915;41.5748;False
+synthetic;1193.0;45.3784;41.6278;False
+synthetic;1194.0;51.3498;41.6808;False
+synthetic;1195.0;51.5363;41.7339;False
+synthetic;1196.0;35.647;41.787;False
+synthetic;1197.0;37.2075;41.8402;False
+synthetic;1198.0;49.318;41.8934;False
+synthetic;1199.0;36.6553;41.9467;False
+synthetic;1200.0;35.3873;42.0;False
+synthetic;1201.0;39.6224;42.0534;False
+synthetic;1202.0;44.2079;42.1068;False
+synthetic;1203.0;41.6482;42.1602;False
+synthetic;1204.0;38.9609;42.2137;False
+synthetic;1205.0;38.8962;42.2672;False
+synthetic;1206.0;38.7591;42.3208;False
+synthetic;1207.0;37.9769;42.3744;False
+synthetic;1208.0;53.8363;42.4281;False
+synthetic;1209.0;43.9694;42.4818;False
+synthetic;1210.0;46.9694;42.5356;False
+synthetic;1211.0;40.144;42.5894;False
+synthetic;1212.0;41.7134;42.6432;False
+synthetic;1213.0;39.1293;42.6971;False
+synthetic;1214.0;29.4925;42.751;False
+synthetic;1215.0;35.915;42.805;False
+synthetic;1216.0;33.8059;42.859;False
+synthetic;1217.0;31.6642;42.9131;False
+synthetic;1218.0;36.9904;42.9672;False
+synthetic;1219.0;49.6461;43.0214;False
+synthetic;1220.0;42.8534;43.0756;False
+synthetic;1221.0;49.5826;43.1298;False
+synthetic;1222.0;45.239;43.1841;False
+synthetic;1223.0;47.1512;43.2384;False
+synthetic;1224.0;38.7883;43.2928;False
+synthetic;1225.0;45.967;43.3472;False
+synthetic;1226.0;47.0453;43.4017;False
+synthetic;1227.0;40.573;43.4562;False
+synthetic;1228.0;46.3085;43.5108;False
+synthetic;1229.0;46.3963;43.5654;False
+synthetic;1230.0;40.8722;43.62;False
+synthetic;1231.0;38.0608;43.6747;False
+synthetic;1232.0;37.8088;43.7294;False
+synthetic;1233.0;44.2167;43.7842;False
+synthetic;1234.0;45.4741;43.839;False
+synthetic;1235.0;39.9313;43.8939;False
+synthetic;1236.0;44.0817;43.9488;False
+synthetic;1237.0;46.8564;44.0038;False
+synthetic;1238.0;47.1497;44.0588;False
+synthetic;1239.0;51.8732;44.1138;False
+synthetic;1240.0;50.5538;44.1689;False
+synthetic;1241.0;39.2176;44.224;False
+synthetic;1242.0;52.6971;44.2792;False
+synthetic;1243.0;41.6795;44.3344;False
+synthetic;1244.0;49.6141;44.3897;False
+synthetic;1245.0;44.7849;44.445;False
+synthetic;1246.0;42.4396;44.5004;False
+synthetic;1247.0;35.5173;44.5558;False
+synthetic;1248.0;43.7534;44.6112;False
+synthetic;1249.0;36.8698;44.6667;False
+synthetic;1250.0;49.5587;44.7222;False
+synthetic;1251.0;52.3618;44.7778;False
+synthetic;1252.0;40.8489;44.8334;False
+synthetic;1253.0;46.3989;44.8891;False
+synthetic;1254.0;41.3178;44.9448;False
+synthetic;1255.0;41.8581;45.0006;False
+synthetic;1256.0;48.9288;45.0564;False
+synthetic;1257.0;44.9195;45.1122;False
+synthetic;1258.0;53.8663;45.1681;False
+synthetic;1259.0;42.8129;45.224;False
+synthetic;1260.0;50.2767;45.28;False
+synthetic;1261.0;45.8231;45.336;False
+synthetic;1262.0;49.371;45.3921;False
+synthetic;1263.0;43.2124;45.4482;False
+synthetic;1264.0;45.2566;45.5044;False
+synthetic;1265.0;44.9831;45.5606;False
+synthetic;1266.0;41.4365;45.6168;False
+synthetic;1267.0;48.9835;45.6731;False
+synthetic;1268.0;48.9807;45.7294;False
+synthetic;1269.0;48.7536;45.7858;False
+synthetic;1270.0;53.5271;45.8422;False
+synthetic;1271.0;53.1454;45.8987;False
+synthetic;1272.0;44.0805;45.9552;False
+synthetic;1273.0;47.877;46.0118;False
+synthetic;1274.0;42.9504;46.0684;False
+synthetic;1275.0;46.2418;46.125;False
+synthetic;1276.0;43.1829;46.1817;False
+synthetic;1277.0;54.3388;46.2384;False
+synthetic;1278.0;48.1137;46.2952;False
+synthetic;1279.0;45.2619;46.352;False
+synthetic;1280.0;52.377;46.4089;False
+synthetic;1281.0;35.6127;46.4658;False
+synthetic;1282.0;36.4522;46.5228;False
+synthetic;1283.0;50.5589;46.5798;False
+synthetic;1284.0;46.9391;46.6368;False
+synthetic;1285.0;47.9461;46.6939;False
+synthetic;1286.0;40.119;46.751;False
+synthetic;1287.0;46.692;46.8082;False
+synthetic;1288.0;56.883;46.8654;False
+synthetic;1289.0;51.0437;46.9227;False
+synthetic;1290.0;47.8285;46.98;False
+synthetic;1291.0;44.8421;47.0374;False
+synthetic;1292.0;45.1219;47.0948;False
+synthetic;1293.0;36.5062;47.1522;False
+synthetic;1294.0;48.4979;47.2097;False
+synthetic;1295.0;51.4946;47.2672;False
+synthetic;1296.0;39.4467;47.3248;False
+synthetic;1297.0;44.0753;47.3824;False
+synthetic;1298.0;41.6528;47.4401;False
+synthetic;1299.0;42.671;47.4978;False
+synthetic;1300.0;47.823;47.5556;False
+synthetic;1301.0;37.1913;47.6134;False
+synthetic;1302.0;50.7426;47.6712;False
+synthetic;1303.0;51.4984;47.7291;False
+synthetic;1304.0;46.5315;47.787;False
+synthetic;1305.0;35.4415;47.845;False
+synthetic;1306.0;42.9209;47.903;False
+synthetic;1307.0;54.1256;47.9611;False
+synthetic;1308.0;34.1292;48.0192;False
+synthetic;1309.0;46.3397;48.0774;False
+synthetic;1310.0;42.2356;48.1356;False
+synthetic;1311.0;52.2167;48.1938;False
+synthetic;1312.0;44.8765;48.2521;False
+synthetic;1313.0;50.3302;48.3104;False
+synthetic;1314.0;51.1961;48.3688;False
+synthetic;1315.0;57.6084;48.4272;False
+synthetic;1316.0;47.471;48.4857;False
+synthetic;1317.0;50.4244;48.5442;False
+synthetic;1318.0;41.1775;48.6028;False
+synthetic;1319.0;54.6134;48.6614;False
+synthetic;1320.0;44.9175;48.72;False
+synthetic;1321.0;45.9749;48.7787;False
+synthetic;1322.0;48.7262;48.8374;False
+synthetic;1323.0;41.0818;48.8962;False
+synthetic;1324.0;50.0989;48.955;False
+synthetic;1325.0;53.8512;49.0139;False
+synthetic;1326.0;50.5375;49.0728;False
+synthetic;1327.0;41.1873;49.1318;False
+synthetic;1328.0;48.5717;49.1908;False
+synthetic;1329.0;52.9599;49.2498;False
+synthetic;1330.0;39.9189;49.3089;False
+synthetic;1331.0;43.9942;49.368;False
+synthetic;1332.0;53.8099;49.4272;False
+synthetic;1333.0;50.8369;49.4864;False
+synthetic;1334.0;51.6055;49.5457;False
+synthetic;1335.0;58.9025;49.605;False
+synthetic;1336.0;52.0071;49.6644;False
+synthetic;1337.0;53.0132;49.7238;False
+synthetic;1338.0;63.3369;49.7832;False
+synthetic;1339.0;48.7737;49.8427;False
+synthetic;1340.0;45.9128;49.9022;False
+synthetic;1341.0;52.1008;49.9618;False
+synthetic;1342.0;52.2164;50.0214;False
+synthetic;1343.0;47.4475;50.0811;False
+synthetic;1344.0;44.9788;50.1408;False
+synthetic;1345.0;61.7498;50.2006;False
+synthetic;1346.0;51.8946;50.2604;False
+synthetic;1347.0;46.6588;50.3202;False
+synthetic;1348.0;54.9597;50.3801;False
+synthetic;1349.0;49.8943;50.44;False
+synthetic;1350.0;49.2356;50.5;False
+synthetic;1351.0;53.3714;50.56;False
+synthetic;1352.0;44.1607;50.6201;False
+synthetic;1353.0;52.4433;50.6802;False
+synthetic;1354.0;60.3051;50.7404;False
+synthetic;1355.0;53.1314;50.8006;False
+synthetic;1356.0;48.9797;50.8608;False
+synthetic;1357.0;48.3856;50.9211;False
+synthetic;1358.0;48.9297;50.9814;False
+synthetic;1359.0;49.772;51.0418;False
+synthetic;1360.0;49.2132;51.1022;False
+synthetic;1361.0;55.7442;51.1627;False
+synthetic;1362.0;42.5572;51.2232;False
+synthetic;1363.0;55.5938;51.2838;False
+synthetic;1364.0;49.4459;51.3444;False
+synthetic;1365.0;53.2897;51.405;False
+synthetic;1366.0;45.8307;51.4657;False
+synthetic;1367.0;58.1696;51.5264;False
+synthetic;1368.0;57.8154;51.5872;False
+synthetic;1369.0;56.446;51.648;False
+synthetic;1370.0;44.1351;51.7089;False
+synthetic;1371.0;55.9154;51.7698;False
+synthetic;1372.0;53.855;51.8308;False
+synthetic;1373.0;43.8654;51.8918;False
+synthetic;1374.0;51.8313;51.9528;False
+synthetic;1375.0;53.8366;52.0139;False
+synthetic;1376.0;54.8554;52.075;False
+synthetic;1377.0;53.0225;52.1362;False
+synthetic;1378.0;53.6536;52.1974;False
+synthetic;1379.0;59.6267;52.2587;False
+synthetic;1380.0;58.4502;52.32;False
+synthetic;1381.0;38.0461;52.3814;False
+synthetic;1382.0;50.8556;52.4428;False
+synthetic;1383.0;51.6809;52.5042;False
+synthetic;1384.0;43.8052;52.5657;False
+synthetic;1385.0;53.0981;52.6272;False
+synthetic;1386.0;58.9326;52.6888;False
+synthetic;1387.0;47.3176;52.7504;False
+synthetic;1388.0;54.4941;52.8121;False
+synthetic;1389.0;48.2947;52.8738;False
+synthetic;1390.0;49.576;52.9356;False
+synthetic;1391.0;60.3843;52.9974;False
+synthetic;1392.0;50.3464;53.0592;False
+synthetic;1393.0;55.4322;53.1211;False
+synthetic;1394.0;43.8269;53.183;False
+synthetic;1395.0;62.5566;53.245;False
+synthetic;1396.0;56.3203;53.307;False
+synthetic;1397.0;52.4566;53.3691;False
+synthetic;1398.0;56.3089;53.4312;False
+synthetic;1399.0;46.4443;53.4934;False
+synthetic;1400.0;59.4682;53.5556;False
+synthetic;1401.0;51.9979;53.6178;False
+synthetic;1402.0;52.6597;53.6801;False
+synthetic;1403.0;51.2841;53.7424;False
+synthetic;1404.0;50.9015;53.8048;False
+synthetic;1405.0;57.3406;53.8672;False
+synthetic;1406.0;55.2092;53.9297;False
+synthetic;1407.0;57.2509;53.9922;False
+synthetic;1408.0;54.0108;54.0548;False
+synthetic;1409.0;56.6834;54.1174;False
+synthetic;1410.0;52.0858;54.18;False
+synthetic;1411.0;65.3913;54.2427;False
+synthetic;1412.0;46.4658;54.3054;False
+synthetic;1413.0;60.6729;54.3682;False
+synthetic;1414.0;61.2706;54.431;False
+synthetic;1415.0;50.2331;54.4939;False
+synthetic;1416.0;65.7032;54.5568;False
+synthetic;1417.0;59.5972;54.6198;False
+synthetic;1418.0;59.5385;54.6828;False
+synthetic;1419.0;54.8859;54.7458;False
+synthetic;1420.0;53.7228;54.8089;False
+synthetic;1421.0;53.825;54.872;False
+synthetic;1422.0;56.8879;54.9352;False
+synthetic;1423.0;62.0044;54.9984;False
+synthetic;1424.0;55.9683;55.0617;False
+synthetic;1425.0;50.5678;55.125;False
+synthetic;1426.0;59.3105;55.1884;False
+synthetic;1427.0;59.8575;55.2518;False
+synthetic;1428.0;58.5885;55.3152;False
+synthetic;1429.0;59.1062;55.3787;False
+synthetic;1430.0;54.0876;55.4422;False
+synthetic;1431.0;50.8609;55.5058;False
+synthetic;1432.0;51.2285;55.5694;False
+synthetic;1433.0;47.4558;55.6331;False
+synthetic;1434.0;56.8815;55.6968;False
+synthetic;1435.0;55.3433;55.7606;False
+synthetic;1436.0;53.6244;55.8244;False
+synthetic;1437.0;41.1101;55.8882;False
+synthetic;1438.0;49.7155;55.9521;False
+synthetic;1439.0;61.6202;56.016;False
+synthetic;1440.0;52.7569;56.08;False
+synthetic;1441.0;57.947;56.144;False
+synthetic;1442.0;49.2547;56.2081;False
+synthetic;1443.0;63.4657;56.2722;False
+synthetic;1444.0;55.6162;56.3364;False
+synthetic;1445.0;57.8508;56.4006;False
+synthetic;1446.0;68.0937;56.4648;False
+synthetic;1447.0;64.1113;56.5291;False
+synthetic;1448.0;55.0606;56.5934;False
+synthetic;1449.0;53.6917;56.6578;False
+synthetic;1450.0;55.0945;56.7222;False
+synthetic;1451.0;59.3362;56.7867;False
+synthetic;1452.0;56.3251;56.8512;False
+synthetic;1453.0;54.9395;56.9158;False
+synthetic;1454.0;64.3163;56.9804;False
+synthetic;1455.0;56.474;57.045;False
+synthetic;1456.0;68.6076;57.1097;False
+synthetic;1457.0;57.6281;57.1744;False
+synthetic;1458.0;66.1658;57.2392;False
+synthetic;1459.0;59.0906;57.304;False
+synthetic;1460.0;62.1837;57.3689;False
+synthetic;1461.0;53.8107;57.4338;False
+synthetic;1462.0;53.23;57.4988;False
+synthetic;1463.0;59.8623;57.5638;False
+synthetic;1464.0;62.5716;57.6288;False
+synthetic;1465.0;57.8952;57.6939;False
+synthetic;1466.0;51.3271;57.759;False
+synthetic;1467.0;51.0229;57.8242;False
+synthetic;1468.0;50.7537;57.8894;False
+synthetic;1469.0;49.1166;57.9547;False
+synthetic;1470.0;58.5674;58.02;False
+synthetic;1471.0;63.7106;58.0854;False
+synthetic;1472.0;58.0837;58.1508;False
+synthetic;1473.0;46.9141;58.2162;False
+synthetic;1474.0;57.3279;58.2817;False
+synthetic;1475.0;57.5332;58.3472;False
+synthetic;1476.0;68.8928;58.4128;False
+synthetic;1477.0;51.1927;58.4784;False
+synthetic;1478.0;56.5907;58.5441;False
+synthetic;1479.0;67.1391;58.6098;False
+synthetic;1480.0;60.9254;58.6756;False
+synthetic;1481.0;61.5579;58.7414;False
+synthetic;1482.0;59.3801;58.8072;False
+synthetic;1483.0;60.5228;58.8731;False
+synthetic;1484.0;62.8271;58.939;False
+synthetic;1485.0;54.9576;59.005;False
+synthetic;1486.0;63.4613;59.071;False
+synthetic;1487.0;52.2721;59.1371;False
+synthetic;1488.0;60.845;59.2032;False
+synthetic;1489.0;60.1631;59.2694;False
+synthetic;1490.0;56.2541;59.3356;False
+synthetic;1491.0;59.2884;59.4018;False
+synthetic;1492.0;56.3554;59.4681;False
+synthetic;1493.0;54.1759;59.5344;False
+synthetic;1494.0;57.8327;59.6008;False
+synthetic;1495.0;54.1473;59.6672;False
+synthetic;1496.0;61.3477;59.7337;False
+synthetic;1497.0;54.0498;59.8002;False
+synthetic;1498.0;63.4266;59.8668;False
+synthetic;1499.0;54.026;59.9334;False
+inflation;2000-01-01 00:00:00;4.6;;True
+inflation;2000-02-01 00:00:00;3.3;;True
+inflation;2000-03-01 00:00:00;2.0;;True
+inflation;2000-04-01 00:00:00;1.7;;True
+inflation;2000-05-01 00:00:00;2.1;;True
+inflation;2000-06-01 00:00:00;3.7;;True
+inflation;2000-07-01 00:00:00;-0.1;;True
+inflation;2000-08-01 00:00:00;0.0;;True
+inflation;2000-09-01 00:00:00;2.6;;True
+inflation;2000-10-01 00:00:00;1.4;;True
+inflation;2000-11-01 00:00:00;0.4;;True
+inflation;2000-12-01 00:00:00;1.6;;True
+inflation;2001-01-01 00:00:00;1.5;;True
+inflation;2001-02-01 00:00:00;0.6;;True
+inflation;2001-03-01 00:00:00;0.6;;True
+inflation;2001-04-01 00:00:00;1.5;;True
+inflation;2001-05-01 00:00:00;0.4;;True
+inflation;2001-06-01 00:00:00;0.6;;True
+inflation;2001-07-01 00:00:00;-1.7;;True
+inflation;2001-08-01 00:00:00;-0.2;;True
+inflation;2001-09-01 00:00:00;0.4;;True
+inflation;2001-10-01 00:00:00;0.2;;True
+inflation;2001-11-01 00:00:00;0.5;;True
+inflation;2001-12-01 00:00:00;1.6;;True
+inflation;2002-01-01 00:00:00;1.0;;True
+inflation;2002-02-01 00:00:00;-1.4;;True
+inflation;2002-03-01 00:00:00;-0.7;;True
+inflation;2002-04-01 00:00:00;1.4;;True
+inflation;2002-05-01 00:00:00;-0.3;;True
+inflation;2002-06-01 00:00:00;-1.8;;True
+inflation;2002-07-01 00:00:00;-1.5;;True
+inflation;2002-08-01 00:00:00;-0.2;;True
+inflation;2002-09-01 00:00:00;0.2;;True
+inflation;2002-10-01 00:00:00;0.7;;True
+inflation;2002-11-01 00:00:00;0.7;;True
+inflation;2002-12-01 00:00:00;1.4;;True
+inflation;2003-01-01 00:00:00;1.5;;True
+inflation;2003-02-01 00:00:00;1.1;;True
+inflation;2003-03-01 00:00:00;1.1;;True
+inflation;2003-04-01 00:00:00;0.7;;True
+inflation;2003-05-01 00:00:00;0.0;;True
+inflation;2003-06-01 00:00:00;0.1;;True
+inflation;2003-07-01 00:00:00;-0.1;;True
+inflation;2003-08-01 00:00:00;-1.7;;True
+inflation;2003-09-01 00:00:00;0.6;;True
+inflation;2003-10-01 00:00:00;1.3;;True
+inflation;2003-11-01 00:00:00;1.9;;True
+inflation;2003-12-01 00:00:00;1.5;;True
+inflation;2004-01-01 00:00:00;1.4;;True
+inflation;2004-02-01 00:00:00;0.4;;True
+inflation;2004-03-01 00:00:00;0.4;;True
+inflation;2004-04-01 00:00:00;0.7;;True
+inflation;2004-05-01 00:00:00;0.7;;True
+inflation;2004-06-01 00:00:00;0.7;;True
+inflation;2004-07-01 00:00:00;0.0;;True
+inflation;2004-08-01 00:00:00;-0.1;;True
+inflation;2004-09-01 00:00:00;1.3;;True
+inflation;2004-10-01 00:00:00;2.2;;True
+inflation;2004-11-01 00:00:00;1.6;;True
+inflation;2004-12-01 00:00:00;2.4;;True
+inflation;2005-01-01 00:00:00;1.7;;True
+inflation;2005-02-01 00:00:00;1.0;;True
+inflation;2005-03-01 00:00:00;1.6;;True
+inflation;2005-04-01 00:00:00;0.7;;True
+inflation;2005-05-01 00:00:00;0.6;;True
+inflation;2005-06-01 00:00:00;0.6;;True
+inflation;2005-07-01 00:00:00;0.3;;True
+inflation;2005-08-01 00:00:00;0.0;;True
+inflation;2005-09-01 00:00:00;0.4;;True
+inflation;2005-10-01 00:00:00;0.9;;True
+inflation;2005-11-01 00:00:00;1.2;;True
+inflation;2005-12-01 00:00:00;0.9;;True
+inflation;2006-01-01 00:00:00;1.2;;True
+inflation;2006-02-01 00:00:00;1.8;;True
+inflation;2006-03-01 00:00:00;-0.3;;True
+inflation;2006-04-01 00:00:00;-0.4;;True
+inflation;2006-05-01 00:00:00;0.5;;True
+inflation;2006-06-01 00:00:00;0.1;;True
+inflation;2006-07-01 00:00:00;0.9;;True
+inflation;2006-08-01 00:00:00;0.0;;True
+inflation;2006-09-01 00:00:00;2.0;;True
+inflation;2006-10-01 00:00:00;2.6;;True
+inflation;2006-11-01 00:00:00;1.8;;True
+inflation;2006-12-01 00:00:00;0.9;;True
+inflation;2007-01-01 00:00:00;0.5;;True
+inflation;2007-02-01 00:00:00;0.6;;True
+inflation;2007-03-01 00:00:00;0.2;;True
+inflation;2007-04-01 00:00:00;0.0;;True
+inflation;2007-05-01 00:00:00;0.6;;True
+inflation;2007-06-01 00:00:00;2.2;;True
+inflation;2007-07-01 00:00:00;1.4;;True
+inflation;2007-08-01 00:00:00;0.6;;True
+inflation;2007-09-01 00:00:00;2.2;;True
+inflation;2007-10-01 00:00:00;2.9;;True
+inflation;2007-11-01 00:00:00;2.2;;True
+inflation;2007-12-01 00:00:00;2.1;;True
+inflation;2008-01-01 00:00:00;2.9;;True
+inflation;2008-02-01 00:00:00;2.7;;True
+inflation;2008-03-01 00:00:00;3.8;;True
+inflation;2008-04-01 00:00:00;3.1;;True
+inflation;2008-05-01 00:00:00;1.3;;True
+inflation;2008-06-01 00:00:00;0.8;;True
+inflation;2008-07-01 00:00:00;-0.5;;True
+inflation;2008-08-01 00:00:00;-0.1;;True
+inflation;2008-09-01 00:00:00;1.1;;True
+inflation;2008-10-01 00:00:00;1.7;;True
+inflation;2008-11-01 00:00:00;1.5;;True
+inflation;2008-12-01 00:00:00;2.1;;False
+inflation;2009-01-01 00:00:00;2.9;;False
+inflation;2009-02-01 00:00:00;1.5;;False
+inflation;2009-03-01 00:00:00;1.4;;False
+inflation;2009-04-01 00:00:00;0.9;;False
+inflation;2009-05-01 00:00:00;0.5;;False
+inflation;2009-06-01 00:00:00;1.1;;False
+inflation;2009-07-01 00:00:00;-0.1;;False
+inflation;2009-08-01 00:00:00;-0.2;;False
+inflation;2009-09-01 00:00:00;0.8;;False
+inflation;2009-10-01 00:00:00;0.9;;False
+inflation;2009-11-01 00:00:00;1.1;;False
+inflation;2009-12-01 00:00:00;0.9;;False
+inflation;2010-01-01 00:00:00;1.8;;False
+inflation;2010-02-01 00:00:00;1.9;;False
+inflation;2010-03-01 00:00:00;0.9;;False
+inflation;2010-04-01 00:00:00;-0.3;;False
+inflation;2010-05-01 00:00:00;-0.6;;False
+inflation;2010-06-01 00:00:00;-0.4;;False
+inflation;2010-07-01 00:00:00;-0.2;;False
+inflation;2010-08-01 00:00:00;1.2;;False
+inflation;2010-09-01 00:00:00;2.9;;False
+inflation;2010-10-01 00:00:00;0.5;;False
+inflation;2010-11-01 00:00:00;0.3;;False
+inflation;2010-12-01 00:00:00;0.8;;False
+inflation;2011-01-01 00:00:00;1.0;;False
+inflation;2011-02-01 00:00:00;0.9;;False
+inflation;2011-03-01 00:00:00;1.4;;False
+inflation;2011-04-01 00:00:00;1.3;;False
+inflation;2011-05-01 00:00:00;0.8;;False
+inflation;2011-06-01 00:00:00;0.4;;False
+inflation;2011-07-01 00:00:00;-1.3;;False
+inflation;2011-08-01 00:00:00;-0.4;;False
+inflation;2011-09-01 00:00:00;0.1;;False
+inflation;2011-10-01 00:00:00;0.0;;False
+inflation;2011-11-01 00:00:00;0.1;;False
+inflation;2011-12-01 00:00:00;0.2;;False
+inflation;2012-01-01 00:00:00;0.2;;False
+inflation;2012-02-01 00:00:00;0.2;;False
+inflation;2012-03-01 00:00:00;0.3;;False
+inflation;2012-04-01 00:00:00;0.0;;False
+inflation;2012-05-01 00:00:00;-0.3;;False
+inflation;2012-06-01 00:00:00;-0.3;;False
+inflation;2012-07-01 00:00:00;-0.2;;False
+inflation;2012-08-01 00:00:00;-0.3;;False
+inflation;2012-09-01 00:00:00;0.1;;False
+inflation;2012-10-01 00:00:00;0.0;;False
+inflation;2012-11-01 00:00:00;-0.1;;False
+inflation;2012-12-01 00:00:00;0.2;;False
+inflation;2013-01-01 00:00:00;0.2;;False
+inflation;2013-02-01 00:00:00;-0.1;;False
+inflation;2013-03-01 00:00:00;0.0;;False
+inflation;2013-04-01 00:00:00;0.0;;False
+inflation;2013-05-01 00:00:00;0.1;;False
+inflation;2013-06-01 00:00:00;0.0;;False
+inflation;2013-07-01 00:00:00;-0.1;;False
+inflation;2013-08-01 00:00:00;-0.7;;False
+inflation;2013-09-01 00:00:00;0.0;;False
+inflation;2013-10-01 00:00:00;0.4;;False
+inflation;2013-11-01 00:00:00;0.2;;False
+inflation;2013-12-01 00:00:00;0.5;;False
+inflation;2014-01-01 00:00:00;0.2;;False
+inflation;2014-02-01 00:00:00;0.6;;False
+inflation;2014-03-01 00:00:00;2.2;;False
+inflation;2014-04-01 00:00:00;3.3;;False
+inflation;2014-05-01 00:00:00;3.8;;False
+inflation;2014-06-01 00:00:00;1.0;;False
+inflation;2014-07-01 00:00:00;0.4;;False
+inflation;2014-08-01 00:00:00;0.8;;False
+inflation;2014-09-01 00:00:00;2.9;;False
+inflation;2014-10-01 00:00:00;2.4;;False
+inflation;2014-11-01 00:00:00;1.9;;False
+inflation;2014-12-01 00:00:00;3.0;;False
+inflation;2015-01-01 00:00:00;3.1;;False
+inflation;2015-02-01 00:00:00;5.3;;False
+inflation;2015-03-01 00:00:00;10.8;;False
+inflation;2015-04-01 00:00:00;14.0;;False
+inflation;2015-05-01 00:00:00;2.2;;False
+inflation;2015-06-01 00:00:00;0.4;;False
+inflation;2015-07-01 00:00:00;-1.0;;False
+inflation;2015-08-01 00:00:00;-0.8;;False
+inflation;2015-09-01 00:00:00;2.3;;False
+inflation;2015-10-01 00:00:00;-1.3;;False
+inflation;2015-11-01 00:00:00;2.0;;False
+inflation;2015-12-01 00:00:00;0.7;;False
+inflation;2016-01-01 00:00:00;0.9;;False
+inflation;2016-02-01 00:00:00;-0.4;;False
+inflation;2016-03-01 00:00:00;1.0;;False
+inflation;2016-04-01 00:00:00;3.5;;False
+inflation;2016-05-01 00:00:00;0.1;;False
+inflation;2016-06-01 00:00:00;-0.2;;False
+inflation;2016-07-01 00:00:00;-0.1;;False
+inflation;2016-08-01 00:00:00;-0.3;;False
+inflation;2016-09-01 00:00:00;1.8;;False
+inflation;2016-10-01 00:00:00;2.8;;False
+inflation;2016-11-01 00:00:00;1.8;;False
+inflation;2016-12-01 00:00:00;0.9;;False
+inflation;2017-01-01 00:00:00;1.1;;False
+inflation;2017-02-01 00:00:00;1.0;;False
+inflation;2017-03-01 00:00:00;1.8;;False
+inflation;2017-04-01 00:00:00;0.9;;False
+inflation;2017-05-01 00:00:00;1.3;;False
+inflation;2017-06-01 00:00:00;1.6;;False
+inflation;2017-07-01 00:00:00;0.2;;False
+inflation;2017-08-01 00:00:00;-0.1;;False
+inflation;2017-09-01 00:00:00;2.0;;False
+inflation;2017-10-01 00:00:00;1.2;;False
+inflation;2017-11-01 00:00:00;0.9;;False
+inflation;2017-12-01 00:00:00;1.0;;False
+inflation;2018-01-01 00:00:00;1.5;;False
+inflation;2018-02-01 00:00:00;0.9;;False
+inflation;2018-03-01 00:00:00;1.1;;False
+inflation;2018-04-01 00:00:00;0.8;;False
+inflation;2018-05-01 00:00:00;0.0;;False
+inflation;2018-06-01 00:00:00;0.0;;False
+inflation;2018-07-01 00:00:00;-0.7;;False
+inflation;2018-08-01 00:00:00;0.0;;False
+inflation;2018-09-01 00:00:00;1.9;;False
+inflation;2018-10-01 00:00:00;1.7;;False
+inflation;2018-11-01 00:00:00;1.4;;False
+inflation;2018-12-01 00:00:00;0.8;;False
+inflation;2019-01-01 00:00:00;1.0;;False
+inflation;2019-02-01 00:00:00;0.5;;False
+inflation;2019-03-01 00:00:00;0.9;;False
+inflation;2019-04-01 00:00:00;1.0;;False
+inflation;2019-05-01 00:00:00;0.7;;False
+inflation;2019-06-01 00:00:00;-0.5;;False
+inflation;2019-07-01 00:00:00;-0.6;;False
+inflation;2019-08-01 00:00:00;-0.3;;False
+inflation;2019-09-01 00:00:00;0.7;;False
+inflation;2019-10-01 00:00:00;0.7;;False
+inflation;2019-11-01 00:00:00;0.1;;False
+inflation;2019-12-01 00:00:00;-0.2;;False
+inflation;2020-01-01 00:00:00;0.2;;False
+inflation;2020-02-01 00:00:00;-0.3;;False
+inflation;2020-03-01 00:00:00;0.8;;False
+inflation;2020-04-01 00:00:00;0.8;;False
+inflation;2020-05-01 00:00:00;0.3;;False
+inflation;2020-06-01 00:00:00;0.2;;False
+inflation;2020-07-01 00:00:00;-0.6;;False
+inflation;2020-08-01 00:00:00;-0.2;;False
+inflation;2020-09-01 00:00:00;0.5;;False
+inflation;2020-10-01 00:00:00;1.0;;False
+inflation;2020-11-01 00:00:00;1.3;;False
+inflation;2020-12-01 00:00:00;0.9;;False
+inflation;2021-01-01 00:00:00;1.3;;False
+inflation;2021-02-01 00:00:00;1.0;;False
+inflation;2021-03-01 00:00:00;1.7;;False
+inflation;2021-04-01 00:00:00;0.7;;False
+inflation;2021-05-01 00:00:00;1.3;;False
+inflation;2021-06-01 00:00:00;0.2;;False
+inflation;2021-07-01 00:00:00;0.1;;False
+inflation;2021-08-01 00:00:00;-0.2;;False
+inflation;2021-09-01 00:00:00;1.2;;False
+inflation;2021-10-01 00:00:00;0.9;;False
+inflation;2021-11-01 00:00:00;0.8;;False
+inflation;2021-12-01 00:00:00;0.6;;False
+inflation;2022-01-01 00:00:00;1.3;;False
+inflation;2022-02-01 00:00:00;1.6;;False
+inflation;2022-03-01 00:00:00;4.5;;False
+inflation;2022-04-01 00:00:00;3.1;;False
+inflation;2022-05-01 00:00:00;2.7;;False
+inflation;2022-06-01 00:00:00;3.1;;False
+inflation;2022-07-01 00:00:00;0.7;;False
+inflation;2022-08-01 00:00:00;1.1;;False
+inflation;2022-09-01 00:00:00;1.9;;False
+inflation;2022-10-01 00:00:00;2.5;;False
+inflation;2022-11-01 00:00:00;0.7;;False
+inflation;2022-12-01 00:00:00;0.7;;False
+inflation;2023-01-01 00:00:00;0.8;;False
+inflation;2023-02-01 00:00:00;0.7;;False
+inflation;2023-03-01 00:00:00;1.5;;False
+inflation;2023-04-01 00:00:00;0.2;;False
+inflation;2023-05-01 00:00:00;0.5;;False
+inflation;2023-06-01 00:00:00;0.8;;False
+inflation;2023-07-01 00:00:00;-0.6;;False
+inflation;2023-08-01 00:00:00;-1.4;;False
+inflation;2023-09-01 00:00:00;0.5;;False
+inflation;2023-10-01 00:00:00;0.8;;False
+inflation;2023-11-01 00:00:00;0.5;;False
+inflation;2023-12-01 00:00:00;0.7;;False
+inflation;2024-01-01 00:00:00;0.4;;False
+inflation;2024-02-01 00:00:00;0.3;;False
+inflation;2024-03-01 00:00:00;0.5;;False
+inflation;2024-04-01 00:00:00;0.2;;False
+inflation;2024-05-01 00:00:00;0.6;;False
+inflation;2024-06-01 00:00:00;2.2;;False
+inflation;2024-07-01 00:00:00;0.0;;False
+inflation;2024-08-01 00:00:00;0.6;;False
+inflation;2024-09-01 00:00:00;1.5;;False
+inflation;2024-10-01 00:00:00;1.8;;False
+inflation;2024-11-01 00:00:00;1.9;;False
+inflation;2024-12-01 00:00:00;1.4;;False
+inflation;2025-01-01 00:00:00;1.2;;False
+inflation;2025-02-01 00:00:00;0.8;;False
+inflation;2025-03-01 00:00:00;1.5;;False
+inflation;2025-04-01 00:00:00;0.7;;False
+inflation;2025-05-01 00:00:00;1.3;;False
+inflation;2025-06-01 00:00:00;0.8;;False
+inflation;2025-07-01 00:00:00;-0.2;;False
+inflation;2025-08-01 00:00:00;-0.2;;False
+inflation;2025-09-01 00:00:00;0.3;;False
+inflation;2025-10-01 00:00:00;0.9;;False
+inflation;2025-11-01 00:00:00;0.4;;False
+inflation;2025-12-01 00:00:00;0.2;;False
+inflation;2026-01-01 00:00:00;0.7;;False
+inflation;2026-02-01 00:00:00;1.0;;False
+inflation;2026-03-01 00:00:00;1.7;;False
+inflation;2026-04-01 00:00:00;1.4;;False
+inflation;2026-05-01 00:00:00;0.9;;False
+inflation;2026-06-01 00:00:00;-0.1;;False
+inflation;2026-07-01 00:00:00;0.3;;False
+inflation;2026-08-01 00:00:00;0.1;;False
+inflation;2026-09-01 00:00:00;2.1;;False

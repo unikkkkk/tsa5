@@ -1,0 +1,116 @@
+{
+  "synthetic": {
+    "n_total": 1500,
+    "n_obs": 500,
+    "obs": {
+      "mean": 11.7807,
+      "std": 5.0887,
+      "skewness": 0.1756,
+      "excess_kurtosis": -0.2126
+    },
+    "adf_obs": {
+      "diff0": {
+        "c": {
+          "stat": -6.2766,
+          "p_value": 0.0
+        },
+        "ct": {
+          "stat": -20.0156,
+          "p_value": 0.0
+        }
+      },
+      "diff1": {
+        "c": {
+          "stat": -10.91,
+          "p_value": 0.0
+        },
+        "ct": {
+          "stat": -10.898,
+          "p_value": 0.0
+        }
+      },
+      "diff2": {
+        "c": {
+          "stat": -12.0805,
+          "p_value": 0.0
+        },
+        "ct": {
+          "stat": -12.0677,
+          "p_value": 0.0
+        }
+      }
+    },
+    "d": 0,
+    "trend": {
+      "slope": 0.011545,
+      "t_stat": 7.734,
+      "significant": true
+    },
+    "season": {
+      "period": null,
+      "acf": null,
+      "bound": null,
+      "seasonal": false
+    },
+    "noise_obs": {
+      "mean": -0.0656,
+      "std": 4.7949,
+      "skewness": 0.0934,
+      "excess_kurtosis": -0.0516
+    }
+  },
+  "inflation": {
+    "n_total": 321,
+    "n_obs": 107,
+    "obs": {
+      "mean": 0.9654,
+      "std": 1.1446,
+      "skewness": 0.2701,
+      "excess_kurtosis": 0.734
+    },
+    "adf_obs": {
+      "diff0": {
+        "c": {
+          "stat": -5.8511,
+          "p_value": 0.0
+        },
+        "ct": {
+          "stat": -4.3108,
+          "p_value": 0.003
+        }
+      },
+      "diff1": {
+        "c": {
+          "stat": -6.1962,
+          "p_value": 0.0
+        },
+        "ct": {
+          "stat": -6.3923,
+          "p_value": 0.0
+        }
+      },
+      "diff2": {
+        "c": {
+          "stat": -6.3338,
+          "p_value": 0.0
+        },
+        "ct": {
+          "stat": -6.3506,
+          "p_value": 0.0
+        }
+      }
+    },
+    "d": 0,
+    "trend": {
+      "slope": 0.004381,
+      "t_stat": 1.22,
+      "significant": false
+    },
+    "season": {
+      "period": 12,
+      "acf": 0.2517,
+      "bound": 0.1895,
+      "seasonal": true
+    }
+  }
+}
